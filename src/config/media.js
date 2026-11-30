@@ -5,7 +5,7 @@ export const SITE = { url: 'https://clienti.sodanoconsulting.it', indexable: tru
 /* Tutti i video e le immagini del sito in un unico posto (cartella public/assets). */
 export const MEDIA = {
   logo: '/assets/logo.png',
-  heroDesktop: '/assets/hero-desktop.mp4',     // 15,6 s: server → cavo → retro del monitor → giro → sito → logo. 1600x900, keyframe ogni 3 fotogrammi (scroll fluido)
+  heroDesktop: '/assets/hero-desktop.mp4',     // 10,1 s: server → tunnel → sito sul monitor → logo. 1600x900, keyframe ogni 3 fotogrammi (scroll fluido)
   heroMobile: '/assets/hero-mobile.mp4',       // 960x960 quadrato per telefono
   heroPoster: '/assets/hero-poster.jpg',
   deskVideo: '/assets/desk.mp4',

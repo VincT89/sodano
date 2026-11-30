@@ -8,7 +8,7 @@ import Split from '../components/Split.jsx';
 import LeadForm from '../components/LeadForm.jsx';
 import Ph from './Ph.jsx';
 
-/* Pagina di un prodotto pronto (es. r4-Parking): contenuti da src/content/solutions.js.
+/* Pagina di un gestionale in cloud (es. r4-Parking): contenuti da src/content/solutions.js.
    Le funzioni principali sono un percorso: ogni capitolo affianca testo e schermata, alternando i lati. */
 export default function SolutionPage({ id }) {
   const { t, lang } = useLang();
@@ -96,6 +96,13 @@ export default function SolutionPage({ id }) {
                   <div key={g.group}><dt>{g.group}</dt><dd>{g.items}</dd></div>
                 ))}
               </dl>
+            )}
+            {c.integrations.logos?.length > 0 && (
+              <ul className="partner-logos">
+                {c.integrations.logos.map((l) => (
+                  <li key={l.name}><img src={l.src} alt={l.name} width={l.w} height={l.h} loading="lazy" /></li>
+                ))}
+              </ul>
             )}
           </Reveal>
 

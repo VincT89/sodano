@@ -1,4 +1,4 @@
-/* Prodotti pronti ("Soluzioni").
+/* Gestionali in cloud / SaaS ("Soluzioni").
    - draft: true = bozza: visibile solo in sviluppo (npm run dev), esclusa dal sito pubblicato, dal menu e dalla sitemap
    - preview: true = pubblicata ma non indicizzata (noindex, fuori dalla sitemap)
    - i testi tra [[ ]] sono segnaposto da sostituire
@@ -16,15 +16,15 @@ export const SOLUTIONS = [
       it: {
         slug: 'r4-parking',
         name: 'r4-Parking',
-        metaTitle: 'r4-Parking – Gestionale per parcheggi, garage e navette aeroportuali',
-        metaDesc: 'Gestionale web per parcheggi aeroportuali, garage e navette: prenotazioni, disponibilità, clienti, abbonamenti, piano navette, canali di vendita e fatturazione elettronica.',
-        tagline: 'Gestionale per parcheggi, garage e navette aeroportuali',
-        lead: 'Prenotazioni, disponibilità, clienti, ingressi e uscite, abbonamenti, navette, pagamenti e documenti riuniti in un unico ambiente web, pensato per il lavoro quotidiano di chi gestisce un parcheggio.',
+        metaTitle: 'r4-Parking – Gestionale in cloud per parcheggi, garage e navette aeroportuali',
+        metaDesc: 'Gestionale SaaS in cloud per parcheggi aeroportuali, garage e navette: prenotazioni, disponibilità, clienti, abbonamenti, piano navette, canali di vendita e fatturazione elettronica.',
+        tagline: 'Gestionale in cloud per parcheggi, garage e navette aeroportuali',
+        lead: 'Prenotazioni, disponibilità, clienti, ingressi e uscite, abbonamenti, navette, pagamenti e documenti riuniti in un unico gestionale in cloud, pensato per il lavoro quotidiano di chi gestisce un parcheggio.',
         audience: {
           title: 'Per chi è',
           text: [
             'r4-Parking è pensato per parcheggi e garage, in particolare per chi offre parcheggio e navetta verso l’aeroporto. Il personale lavora sul parcheggio selezionato: consulta il programma della giornata, aggiorna le pratiche e segue lo stato dei servizi.',
-            'Una gestione può comprendere più parcheggi, con utenti e anagrafiche condivisi, oppure strutture separate con accessi dedicati: chi lavora su più strutture passa dall’una all’altra con un selettore. Si usa dal browser, senza installare nulla.'
+            'Una gestione può comprendere più parcheggi, con utenti e anagrafiche condivisi, oppure strutture separate con accessi dedicati: chi lavora su più strutture passa dall’una all’altra con un selettore. È un software SaaS: gira in cloud e si usa dal browser, senza installare nulla.'
           ]
         },
         // percorso tra le funzioni: ogni capitolo ha la sua schermata (e a volte una seconda in sovrapposizione)
@@ -66,7 +66,7 @@ export const SOLUTIONS = [
         more: [
           { t: 'Clienti e storico', d: 'Privati e aziende con recapiti, dati di fatturazione e più targhe, segnalazione dei duplicati e storico completo delle operazioni.' },
           { t: 'Tariffe configurabili', d: 'Categorie di posto, capacità e tariffe delle prenotazioni gestite dal pannello.' },
-          { t: 'Fatturazione elettronica', d: 'Documenti preparati dalle prenotazioni, archivio, stati e file XML, con invio tramite Aruba.' },
+          { t: 'Fatturazione elettronica', d: 'Documenti preparati dalle prenotazioni, con archivio, stati e file XML.' },
           { t: 'Biglietti e stampe', d: 'Biglietti di ritiro in formato A4, A6, etichetta o personalizzato, con logo e testi.' },
           { t: 'Inviti alle recensioni', d: 'Invito via WhatsApp a lasciare una recensione su Google dopo l’uscita del veicolo, con gestione del consenso del cliente.' },
           { t: 'Utenti, ruoli e registro attività', d: 'Accessi del personale con ruoli diversi per struttura e registro delle operazioni per gli amministratori.' }
@@ -78,10 +78,17 @@ export const SOLUTIONS = [
             'Pagamenti online, fatturazione elettronica e messaggi WhatsApp si attivano in base ai servizi scelti da ciascun parcheggio.'
           ],
           groups: [
-            { group: 'Portali di prenotazione', items: 'Parkos, ParkingMyCar, Vologio (con supporto Roosh)' },
+            { group: 'Portali di prenotazione', items: 'Parkos, ParkingMyCar' },
             { group: 'Pagamenti', items: 'Stripe, PayPal e pagamento in struttura' },
-            { group: 'Fatturazione elettronica', items: 'Aruba' },
             { group: 'Recensioni via WhatsApp', items: 'Twilio' }
+          ],
+          // loghi dei servizi collegati (file ufficiali, mostrati in bianco)
+          logos: [
+            { name: 'Parkos', src: '/assets/r4-parking/partner/parkos.svg', w: 223, h: 72 },
+            { name: 'ParkingMyCar', src: '/assets/r4-parking/partner/parkingmycar.svg', w: 476, h: 64 },
+            { name: 'Stripe', src: '/assets/r4-parking/partner/stripe.svg', w: 512, h: 214 },
+            { name: 'PayPal', src: '/assets/r4-parking/partner/paypal.svg', w: 167, h: 56 },
+            { name: 'Twilio', src: '/assets/r4-parking/partner/twilio.svg', w: 512, h: 155 }
           ]
         },
         devices: {
@@ -97,7 +104,7 @@ export const SOLUTIONS = [
         faq: [
           { q: 'Bisogna installare qualcosa?', a: 'No: r4-Parking si usa dal browser, su computer, tablet e smartphone.' },
           { q: 'Si possono gestire più parcheggi?', a: 'Sì. Una gestione può comprendere più parcheggi con utenti e anagrafiche condivisi; chi ha accesso a più strutture passa dall’una all’altra con un selettore.' },
-          { q: 'Si collega ai portali di prenotazione?', a: 'Sì, con Parkos, ParkingMyCar e Vologio. Le prenotazioni vengono importate e sincronizzate in automatico; l’attivazione dipende dall’abilitazione presso ciascun portale.' },
+          { q: 'Si collega ai portali di prenotazione?', a: 'Sì, con Parkos e ParkingMyCar. Le prenotazioni vengono importate e sincronizzate in automatico; l’attivazione dipende dall’abilitazione presso ciascun portale.' },
           { q: 'I clienti possono prenotare dal nostro sito?', a: 'Sì: ogni parcheggio ha un modulo di prenotazione pubblico con verifica della disponibilità e prezzo prima della conferma, e può accettare pagamenti online o in struttura.' },
           { q: 'In quali lingue è disponibile?', a: 'L’interfaccia è disponibile in italiano, inglese e olandese.' }
         ]
@@ -114,6 +121,7 @@ function translateSolution(it, t) {
     name: it.name,
     hero: shot(it.hero, t.heroAlt),
     tour: it.tour.map((ch, i) => ({ ...ch, ...t.tour[i], shot: shot(ch.shot, t.tour[i].shotAlt), extra: shot(ch.extra, t.tour[i].extraAlt) })),
+    integrations: { ...t.integrations, logos: it.integrations.logos },
     devices: { ...it.devices, ...t.devices, shots: it.devices.shots.map((x, i) => shot(x, t.devices.shotAlts[i])) }
   };
 }

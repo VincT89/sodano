@@ -1,6 +1,7 @@
 /* Testi del sito nelle 4 lingue. Le versioni DE e NL vanno fatte rileggere da un madrelingua. */
 export const TRANSLATIONS = {
   it: {
+    clientsLabel: 'Alcuni dei nostri clienti',
     navAbout: 'Chi siamo', navServices: 'Servizi', navMap: 'Paesi', navContact: 'Contatti', menuOpen: 'Menu', menuClose: 'Chiudi',
     heroEyebrow: 'Partner tecnologico per PMI e PA · dal 2015',
     w1: 'Strategia.', w2: 'Innovazione.', w3: 'Performance.',
@@ -39,6 +40,7 @@ export const TRANSLATIONS = {
     langSwitched: 'Sito in italiano'
   },
   en: {
+    clientsLabel: 'Some of our clients',
     navAbout: 'About us', navServices: 'Services', navMap: 'Countries', navContact: 'Contact', menuOpen: 'Menu', menuClose: 'Close',
     heroEyebrow: 'Technology partner for businesses and public sector · since 2015',
     w1: 'Strategy.', w2: 'Innovation.', w3: 'Performance.',
@@ -77,6 +79,7 @@ export const TRANSLATIONS = {
     langSwitched: 'Site in English'
   },
   de: {
+    clientsLabel: 'Einige unserer Kunden',
     navAbout: 'Über uns', navServices: 'Leistungen', navMap: 'Länder', navContact: 'Kontakt', menuOpen: 'Menü', menuClose: 'Schließen',
     heroEyebrow: 'Technologiepartner für KMU und öffentliche Verwaltung · seit 2015',
     w1: 'Strategie.', w2: 'Innovation.', w3: 'Performance.',
@@ -115,6 +118,7 @@ export const TRANSLATIONS = {
     langSwitched: 'Website auf Deutsch'
   },
   nl: {
+    clientsLabel: 'Enkele van onze klanten',
     navAbout: 'Over ons', navServices: 'Diensten', navMap: 'Landen', navContact: 'Contact', menuOpen: 'Menu', menuClose: 'Sluiten',
     heroEyebrow: 'Technologiepartner voor mkb en overheid · sinds 2015',
     w1: 'Strategie.', w2: 'Innovatie.', w3: 'Performance.',

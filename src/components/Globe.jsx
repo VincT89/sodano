@@ -7,14 +7,14 @@ import { prefersReducedMotion } from '../hooks/useReveal.js';
 const TARGETS = world.features.filter((f) => f.properties.lang);
 const OTHERS = { type: 'FeatureCollection', features: world.features.filter((f) => !f.properties.lang) };
 const GRATICULE = geoGraticule10();
-const HQ = [16.98, 41.06]; // Valenzano (BA)
-const CITIES = [
-  { lang: 'de', c: [13.40, 52.52] }, // Berlino
-  { lang: 'de', c: [8.54, 47.37] },  // Zurigo
-  { lang: 'nl', c: [4.90, 52.37] },  // Amsterdam
-  { lang: 'it', c: [9.19, 45.46] }   // Milano
+// solo paesi, nessuna città: archi dal centro dell'Italia al centro degli altri paesi serviti
+const ORIGIN = [12.8, 42.6];
+const ANCHORS = [
+  { lang: 'de', c: [8.2, 46.8] },   // Svizzera
+  { lang: 'de', c: [10.3, 51.0] },  // Germania
+  { lang: 'nl', c: [5.6, 52.3] }    // Paesi Bassi
 ];
-const ARCS = CITIES.map((c) => ({ lang: c.lang, line: { type: 'LineString', coordinates: [HQ, c.c] } }));
+const ARCS = ANCHORS.map((a) => ({ lang: a.lang, line: { type: 'LineString', coordinates: [ORIGIN, a.c] } }));
 const LABEL_OFF = { Deutschland: [6, -16], Schweiz: [-44, 6], Italia: [-34, 34], Nederland: [-46, -8] };
 const FOCUS = { it: [12.5, 42.5], en: [5, 48] };
 
@@ -101,22 +101,6 @@ const Globe = forwardRef(function Globe({ lang, onPick }, ref) {
         ctx.beginPath(); path(a.line); ctx.stroke();
       });
       ctx.setLineDash([]);
-
-      const dot = (c, r, color, pulse) => {
-        if (geoDistance(c, center) > Math.PI / 2) return null;
-        const p = projection(c);
-        if (pulse) {
-          const k = (t / 1600) % 1;
-          ctx.strokeStyle = `rgba(227,0,0,${1 - k})`; ctx.lineWidth = 2;
-          ctx.beginPath(); ctx.arc(p[0], p[1], r + k * 16, 0, Math.PI * 2); ctx.stroke();
-        }
-        ctx.fillStyle = color; ctx.beginPath(); ctx.arc(p[0], p[1], r, 0, Math.PI * 2); ctx.fill();
-        ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.stroke();
-        return p;
-      };
-      CITIES.forEach((c) => dot(c.c, 3, '#FF5A52', false));
-      const hq = dot(HQ, 4.5, '#E30000', true);
-      if (hq) label('Valenzano (BA)', hq[0] + 10, hq[1] + 18, '#fff');
 
       TARGETS.forEach((f) => {
         const name = f.properties.name;

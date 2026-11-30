@@ -4,21 +4,16 @@ import { Color, MeshPhongMaterial } from 'three';
 import world from '../data/world.json';
 import { prefersReducedMotion } from '../hooks/useReveal.js';
 
-/* Mappamondo 3D (WebGL): Terra di notte, paesi evidenziati in rilievo, archi animati dalla sede. */
-// Sedi: Valenzano (amministrativa) e Roma (commerciale)
-const HQS = [
-  { id: 'bari', name: 'Valenzano (BA)', lat: 41.06, lng: 16.98, label: { lat: 39.0, lng: 22.8 } },
-  { id: 'roma', name: 'Roma', lat: 41.88, lng: 12.51, label: { lat: 40.4, lng: 8.2 } }
+/* Mappamondo 3D (WebGL): Terra di notte, paesi evidenziati in rilievo, archi animati tra i paesi. */
+// solo paesi, nessuna città: gli archi partono dal centro dell'Italia verso il centro degli altri paesi serviti
+const ORIGIN = { lat: 42.6, lng: 12.8 };
+const ANCHORS = [
+  { lang: 'de', lat: 46.8, lng: 8.2 },   // Svizzera
+  { lang: 'de', lat: 51.0, lng: 10.3 },  // Germania
+  { lang: 'nl', lat: 52.3, lng: 5.6 }    // Paesi Bassi
 ];
-const ROMA = HQS[1], BARI = HQS[0];
-// quota dei segnaposto: sempre sopra il rilievo dei paesi, così restano visibili
-const MARK_ALT = 0.045;
-const CITIES = [
-  { lang: 'it', name: 'Milano', lat: 45.46, lng: 9.19 },
-  { lang: 'de', name: 'Zürich', lat: 47.37, lng: 8.54 },
-  { lang: 'de', name: 'Berlin', lat: 52.52, lng: 13.40 },
-  { lang: 'nl', name: 'Amsterdam', lat: 52.37, lng: 4.90 }
-];
+// quota degli archi: sempre sopra il rilievo dei paesi, così restano visibili
+const ARC_ALT = 0.045;
 // posizioni delle etichette leggermente spostate dal centro del paese, per non sovrapporsi
 const COUNTRY_LABELS = [
   { lang: 'it', name: 'Italia', lat: 43.4, lng: 15.6 },
@@ -49,11 +44,7 @@ const Globe3D = forwardRef(function Globe3D({ lang, onPick }, ref) {
   const countries = world.features;
   // Terra di notte ricolorata in nero/grafite con luci delle città rosse (texture in public/assets/globe)
   const material = useMemo(() => new MeshPhongMaterial({ color: new Color('#ffffff'), emissive: new Color('#120202'), bumpScale: 5, shininess: 6 }), []);
-  // rete: Valenzano ↔ Roma, e da Roma verso le città dei paesi serviti
-  const arcs = useMemo(() => [
-    { lang: 'it', startLat: BARI.lat, startLng: BARI.lng, endLat: ROMA.lat, endLng: ROMA.lng },
-    ...CITIES.map((c) => ({ ...c, startLat: ROMA.lat, startLng: ROMA.lng, endLat: c.lat, endLng: c.lng }))
-  ], []);
+  const arcs = useMemo(() => ANCHORS.map((a) => ({ lang: a.lang, startLat: ORIGIN.lat, startLng: ORIGIN.lng, endLat: a.lat, endLng: a.lng })), []);
 
   // dimensioni dal contenitore
   useEffect(() => {
@@ -156,38 +147,23 @@ const Globe3D = forwardRef(function Globe3D({ lang, onPick }, ref) {
         arcDashGap={0.25}
         arcDashAnimateTime={reduce ? 0 : 1600}
         arcAltitudeAutoScale={0.35}
-        arcStartAltitude={MARK_ALT}
-        arcEndAltitude={MARK_ALT}
+        arcStartAltitude={ARC_ALT}
+        arcEndAltitude={ARC_ALT}
 
-        ringsData={HQS}
-        ringAltitude={MARK_ALT}
-        ringColor={() => (t) => `rgba(227,0,0,${1 - t})`}
-        ringMaxRadius={3.5}
-        ringPropagationSpeed={2}
-        ringRepeatPeriod={reduce ? 0 : 1100}
-
-        pointsData={[...CITIES, ...HQS.map((h) => ({ ...h, hq: true }))]}
-        pointColor={(p) => (p.hq ? '#ffffff' : '#FF5A52')}
-        pointAltitude={MARK_ALT}
-        pointRadius={(p) => (p.hq ? 0.32 : 0.22)}
-        pointsMerge={false}
-
-        htmlElementsData={[...COUNTRY_LABELS, ...HQS.map((h) => ({ ...h.label, hq: true, name: h.name }))]}
+        htmlElementsData={COUNTRY_LABELS}
         htmlAltitude={0.06}
         htmlElement={(d) => {
-          const el = document.createElement(d.hq ? 'span' : 'button');
-          el.className = 'globe-chip' + (d.hq ? ' hq' : '') + (d.lang === lang ? ' on' : '');
+          const el = document.createElement('button');
+          el.type = 'button';
+          el.className = 'globe-chip' + (d.lang === lang ? ' on' : '');
           el.textContent = d.name;
-          if (!d.hq) {
-            el.type = 'button';
-            el.setAttribute('aria-label', `${d.name}: apri il sito in ${d.lang.toUpperCase()}`);
-            el.addEventListener('click', (ev) => { ev.stopPropagation(); pick(d.lang); });
-          }
+          el.setAttribute('aria-label', `${d.name}: apri il sito in ${d.lang.toUpperCase()}`);
+          el.addEventListener('click', (ev) => { ev.stopPropagation(); pick(d.lang); });
           return el;
         }}
         htmlElementVisibilityModifier={(el, visible) => {
           el.style.opacity = visible ? 1 : 0;
-          el.style.pointerEvents = visible && el.tagName === 'BUTTON' ? 'auto' : 'none';
+          el.style.pointerEvents = visible ? 'auto' : 'none';
         }}
       />
       <div className="globe-zoom">

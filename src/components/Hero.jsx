@@ -4,12 +4,12 @@ import { MEDIA } from '../config/media.js';
 import { prefersReducedMotion } from '../hooks/useReveal.js';
 
 /* Momenti del racconto in base all'avanzamento dello scroll (0 → 1) */
-// Video v3 (15,6 s): server 0–6,9 s · cavo e retro del monitor 6,9–9,5 s · giro e sito 9,5–12,2 s · logo 12,2–15,6 s
+// Video v4 (10,1 s): server e tunnel 0–6 s · dissolvenza sul monitor con il sito 6–6,9 s · logo 6,9–10,1 s
 function beatFor(p) {
   if (p < 0.03) return 0;
-  if (p < 0.42) return 1; // server
-  if (p < 0.60) return 2; // cavo verso il monitor
-  if (p < 0.77) return 3; // giro attorno al monitor e sito
+  if (p < 0.30) return 1; // server
+  if (p < 0.57) return 2; // tunnel
+  if (p < 0.70) return 3; // il sito sul monitor
   return 4; // finale: solo logo e scritta
 }
 

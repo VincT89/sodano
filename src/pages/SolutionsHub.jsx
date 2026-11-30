@@ -5,7 +5,7 @@ import Reveal from '../components/Reveal.jsx';
 import Split from '../components/Split.jsx';
 import Ph from './Ph.jsx';
 
-/* Elenco dei prodotti pronti */
+/* Elenco dei gestionali in cloud */
 export default function SolutionsHub() {
   const { t, lang } = useLang();
   const items = liveSolutions(lang);

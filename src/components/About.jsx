@@ -4,6 +4,7 @@ import { STATS } from '../config/media.js';
 import { prefersReducedMotion } from '../hooks/useReveal.js';
 import Reveal from './Reveal.jsx';
 import Split from './Split.jsx';
+import { CLIENTS } from '../content/clients.js';
 
 function Counter({ value, suffix }) {
   const ref = useRef(null);
@@ -50,6 +51,20 @@ export default function About() {
             ))}
           </div>
         </Reveal>
+      </div>
+      <div className="clients" aria-label={t.clientsLabel} role="group">
+        <ul className="sr-only">{CLIENTS.map((c) => <li key={c.name}>{c.name}</li>)}</ul>
+        {/* un solo nastro con tutti i clienti, ripetuto due volte per un giro continuo: sullo schermo ogni logo compare una volta */}
+        <div className="belt" aria-hidden="true">
+          <div className="belt-track">
+            {[...CLIENTS, ...CLIENTS].map((c, i) => (
+              <div className="belt-cell" key={i}>
+                <img src={c.src} alt="" width={c.w} height={c.h} style={{ '--h': c.size + 'px' }} decoding="async" />
+                {c.caption && <span>{c.caption}</span>}
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

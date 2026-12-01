@@ -5,7 +5,10 @@
 :root{--bg:#0B0B0F;--red:#E30000;--red-soft:#FF5A52;--text:#F5F3F0;--text-2:#B9B7BE;--muted:#8C8C96}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-width:none}
+/* nessuna barra di scorrimento visibile: la pagina scorre lo stesso dove serve (telefoni piccoli) */
+html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
+body{scrollbar-width:none}
 body{background:var(--bg);color:var(--text);font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 .bg{position:fixed;inset:0;overflow:hidden;background:#050506}
 .bg video,.bg .lit{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%;transition:opacity .5s}
@@ -76,3 +79,6 @@ h1{font-family:'Sora',sans-serif;font-weight:700;font-size:clamp(24px,3vw,40px);
 .actions .primary{background:var(--red);color:#fff;border:0;box-shadow:0 10px 30px -10px rgba(227,0,0,.7)}
 .actions .primary:hover{transform:translateY(-2px);background:#F20D0D}
 .booting .actions{opacity:0;transform:translateY(10px);pointer-events:none}
+
+/* durante il film la pagina non scorre */
+html.film,html.film body{overflow:hidden}

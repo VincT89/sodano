@@ -1,4 +1,4 @@
-const WORDS = ['Developer', 'Marketing', 'System', 'Cloud', 'AI', 'E-commerce', 'Brand identity'];
+const WORDS = ['Developer', 'Solutions', 'System', 'Cloud', 'AI', 'E-commerce', 'SaaS'];
 
 export default function Marquee() {
   const row = [...WORDS, ...WORDS];

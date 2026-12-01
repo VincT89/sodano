@@ -30,7 +30,7 @@ export default function Footer() {
           <div className="footer-col footer-services">
             <p className="footer-head">{t.navServices}</p>
             {/* servizi raggruppati per area, in righe compatte */}
-            {['dev', 'mkt', 'sys'].map((area) => {
+            {['dev', 'sys'].map((area) => {
               const list = services.filter((x) => x.pillar === area);
               return list.length > 0 && (
                 <div className="footer-area" key={area}>
@@ -43,10 +43,8 @@ export default function Footer() {
             })}
             {solutions.length > 0 && (
               <div className="footer-area">
-                <span className="footer-area-name">{t.navSolutions}</span>
-                <span className="footer-area-links">
-                  {solutions.map((x) => <Link key={x.id} to={pathFor('solution', lang, x.id)}>{x.content[lang].name}</Link>)}
-                </span>
+                {/* una sola voce: dalla pagina delle soluzioni si sceglie il prodotto */}
+                <Link className="footer-area-name" to={pathFor('solutions', lang)}>{t.navSolutions}</Link>
               </div>
             )}
           </div>
@@ -60,7 +58,7 @@ export default function Footer() {
       </div>
       <div className="wrap footer-bottom">
         <span>© {new Date().getFullYear()} {COMPANY.name} · {t.rights}</span>
-        <span>Developer · Marketing · System</span>
+        <span>Developer · Solutions · System</span>
       </div>
     </footer>
   );

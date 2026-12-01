@@ -5,9 +5,9 @@ import { pathFor } from '../router/routes.js';
 import Reveal from './Reveal.jsx';
 
 /* Modulo di contatto riutilizzabile: nella home e in fondo a ogni pagina servizio.
-   service: area preselezionata (dev, mkt, sys); page: nome della pagina da cui arriva la richiesta (va nell'email). */
+   service: area preselezionata (dev, sol, sys); page: nome della pagina da cui arriva la richiesta (va nell'email). */
 const EMPTY = { name: '', company: '', email: '', phone: '', service: '', message: '', consent: false, website: '' };
-const SERVICES = ['dev', 'mkt', 'sys', 'other'];
+const SERVICES = ['dev', 'sol', 'sys', 'other'];
 
 export default function LeadForm({ service = '', page = '' }) {
   const { t, lang } = useLang();
@@ -24,7 +24,7 @@ export default function LeadForm({ service = '', page = '' }) {
     return () => window.removeEventListener('sodano:prefill', on);
   }, []);
 
-  const label = (k) => ({ dev: 'Developer', mkt: 'Marketing', sys: 'System', other: t.fServiceOther }[k]);
+  const label = (k) => ({ dev: 'Developer', sol: 'Solutions', sys: 'System', other: t.fServiceOther }[k]);
   const set = (k) => (e) => {
     const v = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
     setData((d) => ({ ...d, [k]: v }));

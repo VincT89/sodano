@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useLang } from '../i18n/LanguageContext.jsx';
 import { MEDIA, PILLARS } from '../config/media.js';
 import { Link } from '../router/Router.jsx';
-import { servicePagesFor } from '../router/routes.js';
+import { servicePagesFor, liveSolutions, pathFor } from '../router/routes.js';
 
 export default function PillarOverlay({ pillar, onClose }) {
   const { t, lang } = useLang();
@@ -43,6 +43,8 @@ export default function PillarOverlay({ pillar, onClose }) {
   const p = PILLARS[shown];
   const content = t[shown];
   const pages = servicePagesFor(shown, lang);
+  const solutions = shown === 'sol' ? liveSolutions(lang) : [];
+  const hub = pathFor('solutions', lang);
 
   function goContact(e) {
     e.preventDefault();
@@ -54,24 +56,42 @@ export default function PillarOverlay({ pillar, onClose }) {
   return (
     <div className={'pillar' + (visible ? ' open' : '')} role="dialog" aria-modal="true" aria-labelledby="pillarTitle"
       style={{ '--accent': p.accent }}>
-      <video className="pillar-video" src={MEDIA.pillars[shown]} muted loop playsInline autoPlay aria-hidden="true" />
+      {/\.(jpe?g|png|webp)$/.test(MEDIA.pillars[shown])
+        ? <img className="pillar-video pillar-still" src={MEDIA.pillars[shown]} alt="" aria-hidden="true" />
+        : <video className="pillar-video" src={MEDIA.pillars[shown]} muted loop playsInline autoPlay aria-hidden="true" />}
       <div className="pillar-shade" />
       <div className="pillar-panel">
         <button ref={backRef} className="back" type="button" onClick={onClose}>← {t.back}</button>
         <p className="label">{t.navServices}</p>
         <h2 id="pillarTitle">{p.title}</h2>
         <p className="lead">{content.desc}</p>
-        <ul className="pillar-list">
-          {content.items.map((item, i) => {
-            const page = pages.find((x) => x.item === i);
-            return (
-              <li key={item} style={{ transitionDelay: 0.35 + i * 0.08 + 's' }}>
-                {page ? <Link to={page.path}>{item}</Link> : item}
-              </li>
-            );
-          })}
-        </ul>
-        <a className="btn btn-primary" href="#contact" onClick={goContact}>{t.cta1}</a>
+        {shown === 'sol' ? (
+          <>
+            {/* le soluzioni pubblicate, ognuna con la sua pagina */}
+            <ul className="pillar-list">
+              {solutions.map((x, i) => (
+                <li key={x.id} style={{ transitionDelay: 0.35 + i * 0.08 + 's' }}>
+                  <Link to={pathFor('solution', lang, x.id)}><strong>{x.content[lang].name}</strong> · {x.content[lang].tagline}</Link>
+                </li>
+              ))}
+            </ul>
+            {hub && <Link className="btn btn-primary" to={hub}>{content.cta}</Link>}
+          </>
+        ) : (
+          <>
+            <ul className="pillar-list">
+              {content.items.map((item, i) => {
+                const page = pages.find((x) => x.item === i);
+                return (
+                  <li key={item} style={{ transitionDelay: 0.35 + i * 0.08 + 's' }}>
+                    {page ? <Link to={page.path}>{item}</Link> : item}
+                  </li>
+                );
+              })}
+            </ul>
+            <a className="btn btn-primary" href="#contact" onClick={goContact}>{t.cta1}</a>
+          </>
+        )}
       </div>
     </div>
   );

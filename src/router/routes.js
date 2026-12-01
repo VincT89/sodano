@@ -1,6 +1,7 @@
 import { SERVICES } from '../content/services.js';
 import { SOLUTIONS, isLive } from '../content/solutions.js';
 
+
 /* Tutti gli indirizzi del sito. L'italiano sta nella radice, le altre lingue sotto /en/, /de/, /nl/.
    Ogni indirizzo finisce con "/" perché in build ogni pagina diventa una cartella con il suo index.html. */
 export const LANGS = ['it', 'en', 'de', 'nl'];
@@ -77,7 +78,7 @@ export function servicePagesFor(pillar, lang) {
 }
 
 /* Servizi e soluzioni pubblicati (le bozze solo in sviluppo) */
-const AREA_ORDER = ['dev', 'mkt', 'sys'];
+const AREA_ORDER = ['dev', 'sys'];
 export function liveServices(lang) {
   return SERVICES.filter((s) => isLive(s) && s.content[lang])
     .sort((a, b) => AREA_ORDER.indexOf(a.pillar) * 10 + a.item - (AREA_ORDER.indexOf(b.pillar) * 10 + b.item));

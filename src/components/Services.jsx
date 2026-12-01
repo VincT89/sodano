@@ -12,7 +12,7 @@ export default function Services() {
   const videoRef = useRef(null);
   const [zoom, setZoom] = useState(null);       // { origin, scale }
   const [blackout, setBlackout] = useState(false);
-  const [open, setOpen] = useState(null);       // 'dev' | 'mkt' | 'sys'
+  const [open, setOpen] = useState(null);       // 'dev' | 'sol' | 'sys'
   const timers = useRef([]);
 
   // Il video della postazione gira solo quando la sezione è visibile
@@ -40,7 +40,7 @@ export default function Services() {
     const h = HOTSPOTS.find((x) => x.key === key);
     stageRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' });
     timers.current.push(setTimeout(() => {
-      setZoom({ origin: `${h.left + h.width / 2}% ${h.top + h.height / 2}%`, scale: key === 'dev' ? 2.6 : 5 });
+      setZoom({ origin: `${h.left + h.width / 2}% ${h.top + h.height / 2}%`, scale: key === 'dev' ? 2.6 : key === 'sol' ? 3.4 : 5 });
       timers.current.push(setTimeout(() => setBlackout(true), 650));
       timers.current.push(setTimeout(() => setOpen(key), 1050));
     }, 250));
@@ -59,7 +59,6 @@ export default function Services() {
           <p className="label">{t.navServices}</p>
           <h2 aria-label={t.servTitle}><Split text={t.servTitle} /></h2>
         </div>
-        <p className="muted">{t.servHint}</p>
       </Reveal>
 
       <div className="desk-wrap">
@@ -82,7 +81,7 @@ export default function Services() {
       </div>
 
       <div className="wrap desk-list">
-        {['dev', 'mkt', 'sys'].map((k) => (
+        {['dev', 'sol', 'sys'].map((k) => (
           <button key={k} type="button" className="desk-chip" onClick={() => enter(k)}>{labelOf(k)}</button>
         ))}
       </div>
@@ -94,5 +93,5 @@ export default function Services() {
 }
 
 function labelOf(k) {
-  return { dev: 'Developer', mkt: 'Marketing', sys: 'System' }[k];
+  return { dev: 'Developer', sol: 'Solutions', sys: 'System' }[k];
 }

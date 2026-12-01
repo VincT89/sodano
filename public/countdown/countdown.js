@@ -16,33 +16,33 @@ const TEXT = {
   it: {
     units: ['giorni', 'ore', 'minuti', 'secondi'],
     title: 'Il 1° gennaio accendiamo il nuovo Sodano Consulting.',
-    sub: 'Siti e software su misura, marketing digitale, infrastrutture IT e cloud: tutto in un unico posto, più chiaro e più veloce.',
+    sub: 'Siti e software su misura, gestionali in cloud, infrastrutture IT e cloud: tutto in un unico posto, più chiaro e più veloce.',
     meanwhile: 'Hai un progetto che non può aspettare? Parliamone subito.',
-    doneTitle: 'Il nuovo Sodano Consulting è online.', doneSub: 'Sviluppo, marketing e sistemi: scopri cosa possiamo costruire insieme.', enter: 'Scopri il nuovo sito',
+    doneTitle: 'Il nuovo Sodano Consulting è online.', doneSub: 'Sviluppo, soluzioni e sistemi: scopri cosa possiamo costruire insieme.', enter: 'Scopri il nuovo sito',
     sr: (d, h, m) => `Mancano ${d} giorni, ${h} ore e ${m} minuti`
   },
   en: {
     units: ['days', 'hours', 'minutes', 'seconds'],
     title: 'On 1 January we switch on the new Sodano Consulting.',
-    sub: 'Custom websites and software, digital marketing, IT infrastructure and cloud: everything in one place, clearer and faster.',
+    sub: 'Custom websites and software, cloud management software, IT infrastructure and cloud: everything in one place, clearer and faster.',
     meanwhile: 'Got a project that can’t wait? Let’s talk now.',
-    doneTitle: 'The new Sodano Consulting is live.', doneSub: 'Development, marketing and systems: discover what we can build together.', enter: 'Discover the new site',
+    doneTitle: 'The new Sodano Consulting is live.', doneSub: 'Development, solutions and systems: discover what we can build together.', enter: 'Discover the new site',
     sr: (d, h, m) => `${d} days, ${h} hours and ${m} minutes to go`
   },
   de: {
     units: ['Tage', 'Stunden', 'Minuten', 'Sekunden'],
     title: 'Am 1. Januar schalten wir das neue Sodano Consulting ein.',
-    sub: 'Websites und Software nach Maß, digitales Marketing, IT-Infrastruktur und Cloud: alles an einem Ort, klarer und schneller.',
+    sub: 'Websites und Software nach Maß, Verwaltungssoftware in der Cloud, IT-Infrastruktur und Cloud: alles an einem Ort, klarer und schneller.',
     meanwhile: 'Ein Projekt, das nicht warten kann? Sprechen wir jetzt darüber.',
-    doneTitle: 'Das neue Sodano Consulting ist online.', doneSub: 'Entwicklung, Marketing und Systeme: Entdecken Sie, was wir gemeinsam bauen können.', enter: 'Neue Website entdecken',
+    doneTitle: 'Das neue Sodano Consulting ist online.', doneSub: 'Entwicklung, Lösungen und Systeme: Entdecken Sie, was wir gemeinsam bauen können.', enter: 'Neue Website entdecken',
     sr: (d, h, m) => `Noch ${d} Tage, ${h} Stunden und ${m} Minuten`
   },
   nl: {
     units: ['dagen', 'uren', 'minuten', 'seconden'],
     title: 'Op 1 januari zetten we het nieuwe Sodano Consulting aan.',
-    sub: 'Websites en software op maat, digitale marketing, IT-infrastructuur en cloud: alles op één plek, duidelijker en sneller.',
+    sub: 'Websites en software op maat, beheersoftware in de cloud, IT-infrastructuur en cloud: alles op één plek, duidelijker en sneller.',
     meanwhile: 'Een project dat niet kan wachten? Laten we nu praten.',
-    doneTitle: 'Het nieuwe Sodano Consulting is online.', doneSub: 'Ontwikkeling, marketing en systemen: ontdek wat we samen kunnen bouwen.', enter: 'Ontdek de nieuwe site',
+    doneTitle: 'Het nieuwe Sodano Consulting is online.', doneSub: 'Ontwikkeling, oplossingen en systemen: ontdek wat we samen kunnen bouwen.', enter: 'Ontdek de nieuwe site',
     sr: (d, h, m) => `Nog ${d} dagen, ${h} uur en ${m} minuten`
   }
 };
@@ -122,7 +122,7 @@ function showTime(animate) {
 
 // ---------- video ----------
 // prima della mezzanotte: il data center spento in loop dietro il countdown;
-// a mezzanotte parte da solo il film completo: leva, data center che si accende, Valenzano, portatile, smartphone
+// a mezzanotte parte da solo il film completo: leva, data center che si accende, viale con le scie luminose, portatile, smartphone
 const idle = $('v-idle'), boot = $('v-boot'), skip = $('skip'), watch = $('watch');
 [idle, boot].forEach((v) => { v.muted = true; });
 skip.textContent = { it: 'Salta il video', en: 'Skip video', de: 'Video überspringen', nl: 'Video overslaan' }[document.documentElement.lang];
@@ -133,6 +133,7 @@ let finaleShown = false;
 function showDoneUI() {
   if (finaleShown) return; finaleShown = true;
   document.body.classList.remove('booting');
+  document.documentElement.classList.remove('film');
   document.body.classList.add('booted');
   skip.hidden = true;
   if (window.__doneText) window.__doneText();
@@ -143,6 +144,7 @@ window.__finale = () => {
   if (reduce) { showDoneUI(); return; }
   boot.currentTime = 0;
   document.body.classList.add('booting');
+  document.documentElement.classList.add('film'); // niente barra di scorrimento durante il film
   skip.hidden = false;
   boot.play().catch(() => { showDoneUI(); offerWatch(); });
 };

@@ -12,14 +12,14 @@ export const MEDIA = {
   deskPoster: '/assets/desk-poster.jpg',
   pillars: {
     dev: '/assets/pillar-dev.mp4',
-    mkt: '/assets/pillar-mkt.mp4',
+    sol: '/assets/pillar-sol.jpg', // immagine fissa con un lento movimento
     sys: '/assets/pillar-sys.mp4'
   }
 };
 
 export const PILLARS = {
   dev: { title: 'Developer', accent: '#FF3B3B' },
-  mkt: { title: 'Marketing', accent: '#F5A524' },
+  sol: { title: 'Solutions', accent: '#F5A524' },
   sys: { title: 'System', accent: '#9AA4B2' }
 };
 
@@ -27,7 +27,7 @@ export const PILLARS = {
 export const HOTSPOTS = [
   { key: 'sys', left: 9, top: 38, width: 12.5, height: 33 },
   { key: 'dev', left: 31, top: 15.5, width: 40.5, height: 57 },
-  { key: 'mkt', left: 81.5, top: 46.5, width: 10, height: 28 }
+  { key: 'sol', left: 69, top: 55, width: 27, height: 24 }
 ];
 
 export const CONTACTS = {

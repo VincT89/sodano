@@ -9,7 +9,6 @@ export default function Header() {
   const { t, lang } = useLang();
   const { route } = useRouter();
   const home = pathFor('home', lang);
-  const solutions = pathFor('solutions', lang); // compare solo se c'è almeno una soluzione pubblicata
   // il modulo contatti: nella pagina servizio c'è il suo, altrove si va a quello della home
   const contact = (route.page === 'service' ? route.path : home) + '#contact';
   const [scrolled, setScrolled] = useState(false);
@@ -44,9 +43,6 @@ export default function Header() {
       <nav className="nav" id="site-nav" aria-label="Menu" onClick={(e) => e.target.closest('a') && setMenu(false)}>
         <Link to={home + '#about'}>{t.navAbout}</Link>
         <Link to={home + '#services'}>{t.navServices}</Link>
-        {solutions && <Link to={solutions} aria-current={route.page === 'solutions' || route.page === 'solution' ? 'page' : undefined}>{t.navSolutions}</Link>}
-        <Link to={home + '#map'}>{t.navMap}</Link>
-        <Link to={home + '#contact'}>{t.navContact}</Link>
         <Link className="btn btn-primary nav-cta" to={contact}>{t.cta1}</Link>
       </nav>
       <div className="header-right">

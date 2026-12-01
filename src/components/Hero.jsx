@@ -66,7 +66,10 @@ export default function Hero() {
     const section = sectionRef.current;
     const video = videoRef.current;
     const reduce = prefersReducedMotion();
-    let duration = 0, current = 0, seeking = false, raf = 0, lastBeat = -1;
+    let duration = 0, current = 0, seeking = false, raf = 0, lastBeat = -1, lastZoom = '';
+    // telefono: il video (quadrato) riempie lo schermo e nel finale si allontana quanto basta
+    // perché la scritta del logo resti intera
+    const narrow = window.matchMedia('(max-width: 820px), (max-aspect-ratio: 4/5)');
 
     const onMeta = () => {
       duration = video.duration || 20;
@@ -89,6 +92,15 @@ export default function Hero() {
           try { video.currentTime = current; } catch (e) { seeking = false; }
         }
       }
+      if (narrow.matches && video.videoWidth) {
+        const vw = window.innerWidth, vh = window.innerHeight;
+        const fit = Math.min(vw / video.videoWidth, vh / video.videoHeight); // dimensione con object-fit: contain
+        const cover = Math.max(vw / (video.videoWidth * fit), vh / (video.videoHeight * fit));
+        const logo = Math.min(cover, vw / (0.84 * video.videoWidth * fit)); // la scritta occupa il 76% della larghezza: ne resta visibile l’84%
+        const k = Math.min(1, Math.max(0, (p - 0.66) / 0.16));
+        const z = (cover + (logo - cover) * (k * k * (3 - 2 * k))).toFixed(3);
+        if (z !== lastZoom) { lastZoom = z; video.style.transform = `scale(${z})`; }
+      } else if (lastZoom) { lastZoom = ''; video.style.transform = ''; }
       const b = beatFor(p);
       if (b !== lastBeat) { lastBeat = b; setBeat(b); }
       raf = requestAnimationFrame(tick);

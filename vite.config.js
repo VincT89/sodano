@@ -26,14 +26,14 @@ const countdownPage = {
   configureServer(server) { server.middlewares.use(rewriteCountdown); },
   configurePreviewServer(server) { server.middlewares.use(rewriteCountdown); }
 };
-// Come in produzione (.htaccess): fino alla mezzanotte del 1° gennaio 2027 la home mostra prima il countdown,
+// Come in produzione (.htaccess): fino alla mezzanotte del 1° gennaio 2027 le home (/, /en/, /de/, /nl/) mostrano prima il countdown,
 // finché "Entra nel sito" non imposta il cookie sodano_cd per la sessione.
 const LAUNCH = Date.UTC(2026, 11, 31, 23, 0, 0);
 function rewriteCountdown(req, res, next) {
   const [path, query] = req.url.split('?');
   const q = query ? '?' + query : '';
   if (path === '/countdown' || path === '/countdown/') req.url = '/countdown/index.html' + q;
-  else if ((path === '/' || path === '/index.html') && req.method === 'GET' && Date.now() < LAUNCH
+  else if (/^\/((en|de|nl)\/)?(index\.html)?$/.test(path) && req.method === 'GET' && Date.now() < LAUNCH
     && !/(^|;\s*)sodano_cd=1/.test(req.headers.cookie || '') && (req.headers.accept || '').includes('text/html')) {
     req.url = '/countdown/index.html' + q;
   }

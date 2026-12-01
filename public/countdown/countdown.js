@@ -46,9 +46,19 @@ const TEXT = {
     sr: (d, h, m) => `Nog ${d} dagen, ${h} uur en ${m} minuten`
   }
 };
-const lang = params.get('lang') || (navigator.language || 'it').slice(0, 2);
+// lingua: ?lang, poi la home da cui arriva (/en/, /de/, /nl/), poi la lingua del browser
+const fromPath = (location.pathname.match(/^\/(en|de|nl)(\/|$)/) || [])[1];
+const lang = params.get('lang') || fromPath || (navigator.language || 'it').slice(0, 2);
 const T = TEXT[lang] || TEXT.it;
 document.documentElement.lang = TEXT[lang] ? lang : 'it';
+document.title = {
+  it: 'Sodano Consulting – Il nuovo sito arriva il 1° gennaio 2027',
+  en: 'Sodano Consulting – The new website launches on 1 January 2027',
+  de: 'Sodano Consulting – Die neue Website startet am 1. Januar 2027',
+  nl: 'Sodano Consulting – De nieuwe website komt op 1 januari 2027'
+}[document.documentElement.lang];
+// "Entra nel sito" porta alla home nella stessa lingua
+const HOME = { it: '/', en: '/en/', de: '/de/', nl: '/nl/' }[document.documentElement.lang];
 const $ = (id) => document.getElementById(id);
 $('title').textContent = T.title; $('sub').textContent = T.sub;
 $('meanwhile').textContent = T.meanwhile; $('enter').textContent = T.enter;
@@ -61,6 +71,7 @@ const BTN = {
 }[document.documentElement.lang];
 $('preview').textContent = preview ? BTN[1] : BTN[0];
 $('go').textContent = BTN[2];
+$('go').href = HOME; $('enter').href = HOME;
 // chi entra nel sito non rivede il countdown fino alla chiusura del browser (cookie letto dal .htaccess)
 for (const id of ['go', 'enter']) $(id).addEventListener('click', () => { document.cookie = 'sodano_cd=1; path=/; SameSite=Lax'; });
 $('preview').addEventListener('click', () => {

@@ -87,6 +87,7 @@ export default function SolutionPage({ id }) {
             </Reveal>
           )}
 
+          {c.integrations && (
           <Reveal className="svc-block">
             <h2>{c.integrations.title}</h2>
             {c.integrations.text.map((p, i) => <p className="svc-text" key={i}><Ph text={p} /></p>)}
@@ -105,6 +106,7 @@ export default function SolutionPage({ id }) {
               </ul>
             )}
           </Reveal>
+          )}
 
           {c.devices && (
             <Reveal className="svc-block sol-devices">

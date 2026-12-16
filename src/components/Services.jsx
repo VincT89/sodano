@@ -5,9 +5,12 @@ import { prefersReducedMotion } from '../hooks/useReveal.js';
 import Reveal from './Reveal.jsx';
 import Split from './Split.jsx';
 import PillarOverlay from './PillarOverlay.jsx';
+import { useRouter } from '../router/Router.jsx';
+import { pathFor } from '../router/routes.js';
 
 export default function Services() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const { navigate } = useRouter();
   const stageRef = useRef(null);
   const videoRef = useRef(null);
   const [zoom, setZoom] = useState(null);       // { origin, scale }
@@ -36,13 +39,16 @@ export default function Services() {
   }, []);
 
   function enter(key) {
-    if (prefersReducedMotion()) { setOpen(key); return; }
+    // Solutions porta alla pagina dei gestionali in cloud, le altre aree aprono il loro pannello
+    const hub = key === 'sol' && pathFor('solutions', lang);
+    const show = () => (hub ? navigate(hub) : setOpen(key));
+    if (prefersReducedMotion()) { show(); return; }
     const h = HOTSPOTS.find((x) => x.key === key);
     stageRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' });
     timers.current.push(setTimeout(() => {
       setZoom({ origin: `${h.left + h.width / 2}% ${h.top + h.height / 2}%`, scale: key === 'dev' ? 2.6 : key === 'sol' ? 3.4 : 5 });
       timers.current.push(setTimeout(() => setBlackout(true), 650));
-      timers.current.push(setTimeout(() => setOpen(key), 1050));
+      timers.current.push(setTimeout(show, 1050));
     }, 250));
   }
 

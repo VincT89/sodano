@@ -5,6 +5,9 @@ import { prefersReducedMotion } from '../hooks/useReveal.js';
 import Reveal from './Reveal.jsx';
 import Split from './Split.jsx';
 import { CLIENTS } from '../content/clients.js';
+import { COMPANY_TEXT } from '../content/company.js';
+import { Link } from '../router/Router.jsx';
+import { pathFor } from '../router/routes.js';
 
 function Counter({ value, suffix }) {
   const ref = useRef(null);
@@ -31,7 +34,7 @@ function Counter({ value, suffix }) {
 }
 
 export default function About() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   return (
     <section className="section about" id="about">
       <div className="wrap grid-2">
@@ -42,6 +45,7 @@ export default function About() {
         <Reveal>
           <p className="lead">{t.aboutBody}</p>
           <p className="muted">{t.aboutBody2}</p>
+          <Link className="about-more" to={pathFor('company', lang)}>{COMPANY_TEXT[lang].moreCompany} →</Link>
           <div className="stats">
             {STATS.map((s) => (
               <div className="stat" key={s.key}>

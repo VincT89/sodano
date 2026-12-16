@@ -1,8 +1,9 @@
 import { useLang } from '../i18n/LanguageContext.jsx';
 import { useConsent } from '../consent/ConsentContext.jsx';
-import { MEDIA, COMPANY, CONTACTS, PILLARS } from '../config/media.js';
+import { MEDIA, COMPANY, CONTACTS, OFFICE_PHONES, PILLARS } from '../config/media.js';
 import { Link } from '../router/Router.jsx';
 import { pathFor, liveServices, liveSolutions } from '../router/routes.js';
+import { CAREERS_TEXT } from '../content/careers.js';
 
 export default function Footer() {
   const { t, lang } = useLang();
@@ -24,7 +25,8 @@ export default function Footer() {
           <p className="footer-head">{t.navContact}</p>
           <a href={'mailto:' + CONTACTS.email}>{CONTACTS.email}</a>
           <a href={'mailto:' + CONTACTS.pec}>PEC {CONTACTS.pec}</a>
-          {CONTACTS.offices.map((o) => <a key={o.key} href={o.phoneHref}>{o.city} · {o.phone}</a>)}
+          {OFFICE_PHONES.map((o) => <a key={o.key} href={o.phoneHref}>{o.city} · {o.phone}</a>)}
+          <Link to={pathFor('careers', lang)}>{CAREERS_TEXT[lang].cta}</Link>
         </div>
         {services.length > 0 && (
           <div className="footer-col footer-services">

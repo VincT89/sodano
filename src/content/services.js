@@ -38,7 +38,7 @@ export const SERVICES = [
         ],
         approach: [
           'Partiamo da cosa deve girare sul server: un sito vetrina, un e-commerce, un gestionale con molti utenti o un’applicazione che scambia dati con altri sistemi hanno esigenze molto diverse. Su questa base scegliamo l’ambiente e le risorse, senza sovradimensionare e senza lasciarti stretto.',
-          'Dopo la messa online restiamo il tuo riferimento: aggiornamenti, controlli e interventi passano da noi, con gli uffici di Valenzano (BA) e Roma.'
+          'Dopo la messa online restiamo il tuo riferimento: aggiornamenti, controlli e interventi passano da noi, dalla sede di Valenzano (BA).'
         ],
         tech: [
           { group: 'Linguaggi e ambienti', items: [{ name: 'PHP 8.4' }, { name: 'Node.js 20, 22 e 24' }] },
@@ -352,7 +352,7 @@ export const SERVICES = [
         ],
         approach: [
           'Partiamo da un sopralluogo e da un’analisi di come lavorate. Proponiamo gli interventi in ordine di priorità, così puoi distribuire la spesa, e documentiamo tutto ciò che configuriamo.',
-          'Dopo l’intervento restiamo il riferimento per l’assistenza, dagli uffici di Valenzano (BA) e Roma.'
+          'Dopo l’intervento restiamo il riferimento per l’assistenza, dalla sede di Valenzano (BA).'
         ],
         faq: [
           { q: 'Lavorate anche con l’attrezzatura che abbiamo già?', a: 'Sì. Valutiamo cosa si può riutilizzare e cosa va sostituito, senza cambiare tutto se non serve.' },
@@ -528,6 +528,40 @@ export const SERVICES = [
           { q: 'Siamo una piccola azienda: rischiamo davvero?', a: 'Sì. Molti attacchi sono automatici e colpiscono chiunque abbia una debolezza, indipendentemente dalle dimensioni.' },
           { q: 'Cosa fare dopo un attacco?', a: 'Isolare i sistemi colpiti, non pagare riscatti senza consulenza e chiamare subito chi gestisce l’infrastruttura. Un buon backup è ciò che permette di ripartire.' },
           { q: 'Ci aiutate anche con gli obblighi di legge?', a: 'Ti supportiamo sulla parte tecnica delle misure di sicurezza richieste dal GDPR; per gli aspetti legali lavoriamo con il tuo consulente.' }
+        ]
+      }
+    }
+  },
+  {
+    id: 'hardware',
+    pillar: 'sys',
+    item: 5,
+    image: '/assets/services/hardware.webp',
+    layout: { hero: 'split', includes: 'rows', order: ['intro',  'includes',  'approach',  'faq'] },
+    content: {
+      it: {
+        slug: 'hardware',
+        title: 'Hardware',
+        metaTitle: 'Hardware per aziende: computer, server e apparati di rete | Sodano Consulting',
+        metaDesc: 'Computer ricondizionati, server e workstation, switch e cablaggi di rete, firewall e sistemi di sicurezza scelti e configurati per la tua azienda.',
+        lead: 'Computer, server e apparati di rete scelti per quello che devono fare, configurati e pronti all’uso.',
+        intro: [
+          'L’hardware giusto non è il più costoso: è quello adatto al lavoro che deve fare, alle persone che lo usano e a quanto deve durare.',
+          'Ti aiutiamo a scegliere computer, server e apparati di rete e li prepariamo pronti all’uso, collegati alla rete e ai servizi che usi già.'
+        ],
+        includes: [
+          { t: 'Computer ricondizionati', d: 'PC fissi e portatili ricondizionati di livello professionale: una scelta più economica e sostenibile del nuovo.' },
+          { t: 'Server e workstation', d: 'Macchine dimensionate sul carico di lavoro, dal server per l’ufficio alla workstation per grafica e calcolo.' },
+          { t: 'Switch e cablaggi di rete', d: 'Switch, armadi rack e cablaggio per una rete ordinata e affidabile.' },
+          { t: 'Firewall e sistemi di sicurezza', d: 'Firewall e apparati che proteggono la rete aziendale dall’esterno.' }
+        ],
+        approach: [
+          'Partiamo da come lavorate oggi: quante postazioni, quali programmi, che rete avete. Su questa base proponiamo una configurazione, con le alternative tra nuovo e ricondizionato e i relativi costi.',
+          'Gli apparati vengono configurati e installati da noi e collegati alla rete esistente. Per la gestione nel tempo si affiancano i servizi di infrastruttura e sicurezza.'
+        ],
+        faq: [
+          { q: 'Un computer ricondizionato è affidabile?', a: 'Un ricondizionato professionale viene controllato e ripristinato prima della vendita. Per l’uso in ufficio è spesso una scelta conveniente; garanzia e condizioni sono indicate nel preventivo.' },
+          { q: 'Vi occupate anche dell’installazione?', a: 'Sì: configuriamo e installiamo gli apparati e li colleghiamo alla rete e ai servizi che usate già.' }
         ]
       }
     }

@@ -19,7 +19,7 @@ export default {
     ],
     approach: [
       'We gaan uit van wat er op de server moet draaien: een bedrijfswebsite, een webshop, software met veel gebruikers of een applicatie die gegevens uitwisselt met andere systemen hebben heel verschillende eisen. Op basis daarvan kiezen we omgeving en capaciteit, zonder te overdimensioneren en zonder u krap te zetten.',
-      'Na de livegang blijven we uw aanspreekpunt: updates, controles en ingrepen lopen via ons, vanuit onze kantoren in Valenzano (Bari) en Rome.'
+      'Na de livegang blijven we uw aanspreekpunt: updates, controles en ingrepen lopen via ons, vanuit ons kantoor in Valenzano (Bari).'
     ],
     tech: [
       { group: 'Talen en runtimes', items: [{ name: 'PHP 8.4' }, { name: 'Node.js 20, 22 en 24' }] },
@@ -232,7 +232,7 @@ export default {
     ],
     approach: [
       'We beginnen met een bezoek ter plaatse en een analyse van hoe u werkt. We stellen de ingrepen voor in volgorde van prioriteit, zodat u de kosten kunt spreiden, en we documenteren alles wat we configureren.',
-      'Daarna blijven we uw aanspreekpunt voor ondersteuning, vanuit onze kantoren in Valenzano (Bari) en Rome.'
+      'Daarna blijven we uw aanspreekpunt voor ondersteuning, vanuit ons kantoor in Valenzano (Bari).'
     ],
     faq: [
       { q: 'Werken jullie ook met de apparatuur die we al hebben?', a: 'Ja. We beoordelen wat hergebruikt kan worden en wat vervangen moet worden, zonder alles te vervangen als dat niet nodig is.' },
@@ -353,6 +353,31 @@ export default {
       { q: 'We zijn een klein bedrijf: lopen we echt risico?', a: 'Ja. Veel aanvallen zijn geautomatiseerd en treffen iedereen met een zwakke plek, ongeacht de omvang.' },
       { q: 'Wat te doen na een aanval?', a: 'De getroffen systemen isoleren, geen losgeld betalen zonder advies en direct de beheerder van uw infrastructuur bellen. Een goede back-up maakt herstel mogelijk.' },
       { q: 'Helpen jullie ook met wettelijke verplichtingen?', a: 'We ondersteunen u bij de technische kant van de beveiligingsmaatregelen die de AVG vereist; voor de juridische aspecten werken we samen met uw adviseur.' }
+    ]
+  },
+  hardware: {
+    slug: 'hardware',
+    title: 'Hardware',
+    metaTitle: 'Hardware voor bedrijven: computers, servers en netwerkapparatuur | Sodano Consulting',
+    metaDesc: 'Gereviseerde computers, servers en workstations, switches en netwerkbekabeling, firewalls en beveiligingssystemen, gekozen en geconfigureerd voor uw bedrijf.',
+    lead: 'Computers, servers en netwerkapparatuur gekozen voor hun taak, geconfigureerd en klaar voor gebruik.',
+    intro: [
+      'De juiste hardware is niet de duurste: het is de hardware die past bij het werk, bij de mensen die ermee werken en bij hoe lang hij mee moet gaan.',
+      'We helpen u computers, servers en netwerkapparatuur te kiezen en maken ze gebruiksklaar, gekoppeld aan uw netwerk en de diensten die u al gebruikt.'
+    ],
+    includes: [
+      { t: 'Gereviseerde computers', d: 'Gereviseerde desktops en laptops van professionele kwaliteit: goedkoper en duurzamer dan nieuw.' },
+      { t: 'Servers en workstations', d: 'Machines afgestemd op de werklast, van de kantoorserver tot de workstation voor grafisch werk en rekenwerk.' },
+      { t: 'Switches en netwerkbekabeling', d: 'Switches, rackkasten en bekabeling voor een overzichtelijk, betrouwbaar netwerk.' },
+      { t: 'Firewalls en beveiligingssystemen', d: 'Firewalls en apparaten die het bedrijfsnetwerk tegen bedreigingen van buitenaf beschermen.' }
+    ],
+    approach: [
+      'We gaan uit van hoe u nu werkt: hoeveel werkplekken, welke programma’s, welk netwerk. Op basis daarvan stellen we een configuratie voor, met de keuze tussen nieuw en gereviseerd en de kosten.',
+      'Wij configureren en installeren de apparatuur en koppelen die aan uw bestaande netwerk. Voor het beheer daarna vullen onze infrastructuur- en beveiligingsdiensten aan.'
+    ],
+    faq: [
+      { q: 'Is een gereviseerde computer betrouwbaar?', a: 'Een professioneel gereviseerd apparaat wordt vóór verkoop gecontroleerd en hersteld. Voor kantoorgebruik is het vaak een voordelige keuze; garantie en voorwaarden staan in de offerte.' },
+      { q: 'Zorgen jullie ook voor de installatie?', a: 'Ja: we configureren en installeren de apparatuur en koppelen die aan het netwerk en de diensten die u al gebruikt.' }
     ]
   }
 };

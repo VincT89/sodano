@@ -1,5 +1,7 @@
 import { SERVICES } from '../content/services.js';
 import { SOLUTIONS, isLive } from '../content/solutions.js';
+import { COMPANY_TEXT } from '../content/company.js';
+import { CAREERS_TEXT } from '../content/careers.js';
 
 
 /* Tutti gli indirizzi del sito. L'italiano sta nella radice, le altre lingue sotto /en/, /de/, /nl/.
@@ -20,6 +22,8 @@ export function normalizePath(p) {
 export function pathFor(page, lang, id) {
   const p = prefix(lang);
   if (page === 'home') return p + '/';
+  if (page === 'company') return `${p}/${COMPANY_TEXT[lang].slug}/`;
+  if (page === 'careers') return `${p}/${CAREERS_TEXT[lang].slug}/`;
   if (page === 'privacy' || page === 'cookie') return `${p}/${LEGAL_SLUG[page]}/`;
   if (page === 'service') {
     const s = SERVICES.find((x) => x.id === id);
@@ -39,6 +43,8 @@ export function allRoutes() {
   const out = [];
   for (const lang of LANGS) {
     out.push({ page: 'home', lang, path: pathFor('home', lang) });
+    out.push({ page: 'company', lang, path: pathFor('company', lang) });
+    out.push({ page: 'careers', lang, path: pathFor('careers', lang) });
     out.push({ page: 'privacy', lang, path: pathFor('privacy', lang) });
     out.push({ page: 'cookie', lang, path: pathFor('cookie', lang) });
     for (const s of SERVICES) {

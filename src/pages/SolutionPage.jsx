@@ -2,7 +2,7 @@ import { useLang } from '../i18n/LanguageContext.jsx';
 import { Link } from '../router/Router.jsx';
 import { pathFor } from '../router/routes.js';
 import { SOLUTIONS } from '../content/solutions.js';
-import { CONTACTS } from '../config/media.js';
+import { CONTACTS, OFFICE_PHONES } from '../config/media.js';
 import Reveal from '../components/Reveal.jsx';
 import Split from '../components/Split.jsx';
 import LeadForm from '../components/LeadForm.jsx';
@@ -20,13 +20,6 @@ export default function SolutionPage({ id }) {
       <section className="sol-hero">
         <div className="wrap">
           <Link className="back page-back" to={pathFor('solutions', lang)}>← {t.backSolutions}</Link>
-          <nav className="crumbs" aria-label="Breadcrumb">
-            <Link to={pathFor('home', lang)}>{t.home}</Link>
-            <span aria-hidden="true">/</span>
-            <Link to={pathFor('solutions', lang)}>{t.navSolutions}</Link>
-            <span aria-hidden="true">/</span>
-            <span aria-current="page">{c.name}</span>
-          </nav>
           <Reveal>
             <p className="sol-kicker"><Ph text={c.tagline} /></p>
             <h1 aria-label={c.name}><Split text={c.name} /></h1>
@@ -143,7 +136,7 @@ export default function SolutionPage({ id }) {
             <p className="muted">{t.sFormSub}</p>
             <dl className="info">
               <div><dt>Email</dt><dd><a href={'mailto:' + CONTACTS.email}>{CONTACTS.email}</a></dd></div>
-              {CONTACTS.offices.map((o) => (
+              {OFFICE_PHONES.map((o) => (
                 <div key={o.key}><dt>{o.city}</dt><dd><a href={o.phoneHref}>{o.phone}</a></dd></div>
               ))}
             </dl>

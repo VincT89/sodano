@@ -2,7 +2,7 @@ import { useLang } from '../i18n/LanguageContext.jsx';
 import { Link } from '../router/Router.jsx';
 import { pathFor, liveServices } from '../router/routes.js';
 import { SERVICES } from '../content/services.js';
-import { PILLARS, CONTACTS } from '../config/media.js';
+import { PILLARS, CONTACTS, OFFICE_PHONES } from '../config/media.js';
 import Reveal from '../components/Reveal.jsx';
 import Split from '../components/Split.jsx';
 import LeadForm from '../components/LeadForm.jsx';
@@ -32,15 +32,6 @@ export default function ServicePage({ id }) {
     <Link className="back page-back" to={home + '#services'} onClick={() => { try { sessionStorage.setItem('sodano-open-pillar', s.pillar); } catch (e) { /* ignora */ } }}>
       ← {t.backServices}
     </Link>
-  );
-  const crumbs = (
-    <nav className="crumbs" aria-label="Breadcrumb">
-      <Link to={home}>{t.home}</Link>
-      <span aria-hidden="true">/</span>
-      <Link to={home + '#services'}>{pillar.title}</Link>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">{c.title}</span>
-    </nav>
   );
   const title = <h1 aria-label={c.title}><Split text={c.title} /></h1>;
   const lead = <p className="lead"><Ph text={c.lead} /></p>;
@@ -119,7 +110,7 @@ export default function ServicePage({ id }) {
       {hero === 'banner' ? (
         <section className="svc-hero">
           <div className="wrap">
-            {back}{crumbs}
+            {back}
             <Reveal className="banner-text">
               <div>{title}</div>
               <div>{lead}{cta}</div>
@@ -131,7 +122,7 @@ export default function ServicePage({ id }) {
         <section className="svc-hero">
           {img}
           <div className="wrap svc-hero-inner">
-            {back}{crumbs}
+            {back}
             <Reveal className="hero-copy">{title}{lead}{cta}</Reveal>
           </div>
         </section>
@@ -168,7 +159,7 @@ export default function ServicePage({ id }) {
             <p className="muted">{t.sFormSub}</p>
             <dl className="info">
               <div><dt>Email</dt><dd><a href={'mailto:' + CONTACTS.email}>{CONTACTS.email}</a></dd></div>
-              {CONTACTS.offices.map((o) => (
+              {OFFICE_PHONES.map((o) => (
                 <div key={o.key}><dt>{o.city}</dt><dd><a href={o.phoneHref}>{o.phone}</a></dd></div>
               ))}
             </dl>

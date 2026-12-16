@@ -4,6 +4,9 @@ import { PAGE_TEXT } from '../i18n/pages.js';
 import { LEGAL } from '../legal/legalTexts.js';
 import { SERVICES } from '../content/services.js';
 import { SOLUTIONS } from '../content/solutions.js';
+import { COMPANY_TEXT } from '../content/company.js';
+import { CAREERS_TEXT } from '../content/careers.js';
+import { R4_TEXT } from '../content/r4core.js';
 import { alternatesFor } from './routes.js';
 
 const HREFLANG = { it: 'it', en: 'en', de: 'de', nl: 'nl' };
@@ -26,8 +29,8 @@ const ORGANIZATION = {
   foundingDate: String(FOUNDED),
   address: postal('Via Eduardo De Filippo, 4', '70010', 'Valenzano', 'BA'),
   department: [
-    { '@type': 'LocalBusiness', name: COMPANY.name + ' – Sede amministrativa', address: postal('Via Eduardo De Filippo, 4', '70010', 'Valenzano', 'BA'), telephone: telIntl(CONTACTS.offices[0].phoneHref), email: CONTACTS.email },
-    { '@type': 'LocalBusiness', name: COMPANY.name + ' – Sede commerciale', address: postal('Via Saluzzo, 76', '00182', 'Roma', 'RM'), telephone: telIntl(CONTACTS.offices[1].phoneHref), email: CONTACTS.email }
+    { '@type': 'LocalBusiness', name: COMPANY.name + ' – Sede legale', address: postal('Via Eduardo De Filippo, 4', '70010', 'Valenzano', 'BA'), telephone: telIntl(CONTACTS.offices[0].phoneHref), email: CONTACTS.email },
+    { '@type': 'LocalBusiness', name: COMPANY.name + ' – Sede operativa', address: postal('Via Rocco Scotellaro, 3', '70010', 'Valenzano', 'BA'), telephone: telIntl(CONTACTS.offices[1].phoneHref), email: CONTACTS.email }
   ],
   sameAs: COMPANY.social
 };
@@ -59,10 +62,16 @@ export function headFor(route) {
       areaServed: 'IT',
       provider: PROVIDER
     };
+  } else if (route.page === 'company') {
+    title = COMPANY_TEXT[route.lang].metaTitle;
+    description = COMPANY_TEXT[route.lang].metaDesc;
+  } else if (route.page === 'careers') {
+    title = CAREERS_TEXT[route.lang].metaTitle;
+    description = CAREERS_TEXT[route.lang].metaDesc;
   } else if (route.page === 'solutions') {
     preview = SOLUTIONS.every((s) => s.preview || s.draft);
-    title = `${t.solHubTitle} – Sodano Consulting`;
-    description = t.solHubLead;
+    title = R4_TEXT[route.lang].metaTitle;
+    description = R4_TEXT[route.lang].metaDesc;
   } else if (route.page === 'solution') {
     const entry = SOLUTIONS.find((s) => s.id === route.id);
     const c = entry.content[route.lang];

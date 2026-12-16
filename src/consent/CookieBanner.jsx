@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { useConsent } from './ConsentContext.jsx';
 import { useLang } from '../i18n/LanguageContext.jsx';
+import { pathFor } from '../router/routes.js';
 
 export default function CookieBanner() {
   const { decided, panelOpen, consent, acceptAll, rejectAll, saveChoice, openPreferences, closePreferences } = useConsent();
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [stats, setStats] = useState(false);
   const [marketing, setMarketing] = useState(false);
   const firstRef = useRef(null);
@@ -23,7 +24,7 @@ export default function CookieBanner() {
       <div className="cookie-box">
         <p className="cookie-title" id="ckTitle">{t.ckTitle}</p>
         <p className="cookie-text">
-          {t.ckText} <a href="#/cookie-policy">{t.legalCookie}</a>.
+          {t.ckText} <a href={pathFor('cookie', lang)}>{t.legalCookie}</a>.
         </p>
 
         {panelOpen && (

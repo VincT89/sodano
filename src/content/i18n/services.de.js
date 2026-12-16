@@ -19,7 +19,7 @@ export default {
     ],
     approach: [
       'Wir gehen davon aus, was auf dem Server laufen soll: Eine Unternehmenswebsite, ein Onlineshop, eine Software mit vielen Nutzern oder eine Anwendung, die Daten mit anderen Systemen austauscht, haben sehr unterschiedliche Anforderungen. Danach wählen wir Umgebung und Ressourcen – ohne Überdimensionierung und ohne Engpässe.',
-      'Nach dem Start bleiben wir Ihr Ansprechpartner: Updates, Kontrollen und Eingriffe laufen über uns, von unseren Büros in Valenzano (Bari) und Rom aus.'
+      'Nach dem Start bleiben wir Ihr Ansprechpartner: Updates, Kontrollen und Eingriffe laufen über uns, von unserem Sitz in Valenzano (Bari) aus.'
     ],
     tech: [
       { group: 'Sprachen und Laufzeitumgebungen', items: [{ name: 'PHP 8.4' }, { name: 'Node.js 20, 22 und 24' }] },
@@ -232,7 +232,7 @@ export default {
     ],
     approach: [
       'Wir beginnen mit einer Besichtigung und einer Analyse Ihrer Arbeitsweise. Die Maßnahmen schlagen wir nach Priorität vor, damit Sie die Kosten verteilen können, und dokumentieren alles, was wir konfigurieren.',
-      'Danach bleiben wir Ihr Ansprechpartner für den Support, von unseren Büros in Valenzano (Bari) und Rom aus.'
+      'Danach bleiben wir Ihr Ansprechpartner für den Support, von unserem Sitz in Valenzano (Bari) aus.'
     ],
     faq: [
       { q: 'Arbeiten Sie auch mit unserer vorhandenen Ausstattung?', a: 'Ja. Wir prüfen, was weiterverwendet werden kann und was ersetzt werden muss, ohne alles zu tauschen, wenn es nicht nötig ist.' },
@@ -353,6 +353,31 @@ export default {
       { q: 'Wir sind ein kleines Unternehmen: Sind wir wirklich gefährdet?', a: 'Ja. Viele Angriffe laufen automatisiert und treffen jeden mit einer Schwachstelle, unabhängig von der Größe.' },
       { q: 'Was tun nach einem Angriff?', a: 'Betroffene Systeme isolieren, kein Lösegeld ohne Beratung zahlen und sofort den IT-Betreuer anrufen. Ein gutes Backup ist das, was den Neustart ermöglicht.' },
       { q: 'Helfen Sie auch bei gesetzlichen Pflichten?', a: 'Wir unterstützen Sie bei der technischen Seite der Sicherheitsmaßnahmen, die die DSGVO verlangt; für die rechtlichen Aspekte arbeiten wir mit Ihrem Berater zusammen.' }
+    ]
+  },
+  hardware: {
+    slug: 'hardware',
+    title: 'Hardware',
+    metaTitle: 'Hardware für Unternehmen: Computer, Server und Netzwerktechnik | Sodano Consulting',
+    metaDesc: 'Generalüberholte Computer, Server und Workstations, Switches und Netzwerkverkabelung, Firewalls und Sicherheitssysteme, ausgewählt und konfiguriert für Ihr Unternehmen.',
+    lead: 'Computer, Server und Netzwerktechnik, ausgewählt für ihre Aufgabe, konfiguriert und einsatzbereit.',
+    intro: [
+      'Die richtige Hardware ist nicht die teuerste, sondern die, die zur Arbeit passt, zu den Menschen, die sie nutzen, und zu der Zeit, die sie halten soll.',
+      'Wir helfen Ihnen bei der Auswahl von Computern, Servern und Netzwerkgeräten und richten sie einsatzbereit ein, verbunden mit Ihrem Netzwerk und den Diensten, die Sie bereits nutzen.'
+    ],
+    includes: [
+      { t: 'Generalüberholte Computer', d: 'Generalüberholte Desktop-PCs und Notebooks in professioneller Qualität: günstiger und nachhaltiger als neu.' },
+      { t: 'Server und Workstations', d: 'Rechner passend zur Arbeitslast, vom Büroserver bis zur Workstation für Grafik und Berechnungen.' },
+      { t: 'Switches und Netzwerkverkabelung', d: 'Switches, Rackschränke und Verkabelung für ein geordnetes, zuverlässiges Netzwerk.' },
+      { t: 'Firewalls und Sicherheitssysteme', d: 'Firewalls und Geräte, die das Firmennetz nach außen schützen.' }
+    ],
+    approach: [
+      'Wir gehen davon aus, wie Sie heute arbeiten: wie viele Arbeitsplätze, welche Programme, welches Netzwerk. Darauf aufbauend schlagen wir eine Konfiguration vor, mit den Alternativen zwischen neu und generalüberholt und den Kosten.',
+      'Wir konfigurieren und installieren die Geräte und binden sie in Ihr bestehendes Netzwerk ein. Für den laufenden Betrieb ergänzen unsere Infrastruktur- und Sicherheitsleistungen.'
+    ],
+    faq: [
+      { q: 'Ist ein generalüberholter Computer zuverlässig?', a: 'Ein professionell generalüberholtes Gerät wird vor dem Verkauf geprüft und wiederhergestellt. Für den Büroeinsatz ist es oft eine günstige Wahl; Garantie und Bedingungen stehen im Angebot.' },
+      { q: 'Übernehmen Sie auch die Installation?', a: 'Ja: Wir konfigurieren und installieren die Geräte und verbinden sie mit dem Netzwerk und den Diensten, die Sie bereits nutzen.' }
     ]
   }
 };

@@ -19,7 +19,7 @@ export default {
     ],
     approach: [
       'We start from what has to run on the server: a company website, an online shop, business software with many users or an application exchanging data with other systems all have very different needs. On that basis we choose the environment and resources, without oversizing and without leaving you short.',
-      'After go-live we remain your point of contact: updates, checks and interventions go through us, from our offices in Valenzano (Bari) and Rome.'
+      'After go-live we remain your point of contact: updates, checks and interventions go through us, from our office in Valenzano (Bari).'
     ],
     tech: [
       { group: 'Languages and runtimes', items: [{ name: 'PHP 8.4' }, { name: 'Node.js 20, 22 and 24' }] },
@@ -232,7 +232,7 @@ export default {
     ],
     approach: [
       'We start with a site visit and an analysis of how you work. We propose interventions in order of priority, so you can spread the cost, and we document everything we configure.',
-      'Afterwards we remain your point of contact for support, from our offices in Valenzano (Bari) and Rome.'
+      'Afterwards we remain your point of contact for support, from our office in Valenzano (Bari).'
     ],
     faq: [
       { q: 'Do you work with the equipment we already have?', a: 'Yes. We assess what can be reused and what needs replacing, without changing everything if it is not necessary.' },
@@ -353,6 +353,31 @@ export default {
       { q: 'We are a small company: are we really at risk?', a: 'Yes. Many attacks are automated and hit anyone with a weakness, regardless of size.' },
       { q: 'What should we do after an attack?', a: 'Isolate the affected systems, do not pay ransoms without advice and call whoever manages your infrastructure straight away. A good backup is what lets you recover.' },
       { q: 'Do you also help with legal obligations?', a: 'We support you on the technical side of the security measures required by the GDPR; for the legal aspects we work with your adviser.' }
+    ]
+  },
+  hardware: {
+    slug: 'hardware',
+    title: 'Hardware',
+    metaTitle: 'Business hardware: computers, servers and network equipment | Sodano Consulting',
+    metaDesc: 'Refurbished computers, servers and workstations, switches and network cabling, firewalls and security systems chosen and configured for your company.',
+    lead: 'Computers, servers and network equipment chosen for the job they have to do, configured and ready to use.',
+    intro: [
+      'The right hardware is not the most expensive: it is the one that suits the work it has to do, the people who use it and how long it has to last.',
+      'We help you choose computers, servers and network equipment and prepare them ready to use, connected to your network and the services you already use.'
+    ],
+    includes: [
+      { t: 'Refurbished computers', d: 'Professional-grade refurbished desktops and laptops: a cheaper and more sustainable choice than new.' },
+      { t: 'Servers and workstations', d: 'Machines sized to the workload, from the office server to the workstation for graphics and computing.' },
+      { t: 'Switches and network cabling', d: 'Switches, rack cabinets and cabling for a tidy, reliable network.' },
+      { t: 'Firewalls and security systems', d: 'Firewalls and devices that protect the company network from outside threats.' }
+    ],
+    approach: [
+      'We start from how you work today: how many workstations, which programs, what network you have. On that basis we propose a configuration, with the alternatives between new and refurbished and their costs.',
+      'We configure and install the equipment and connect it to your existing network. For ongoing management, our infrastructure and security services work alongside.'
+    ],
+    faq: [
+      { q: 'Is a refurbished computer reliable?', a: 'A professional refurbished machine is checked and restored before sale. For office use it is often a good-value choice; warranty and terms are stated in the quote.' },
+      { q: 'Do you also handle installation?', a: 'Yes: we configure and install the equipment and connect it to the network and services you already use.' }
     ]
   }
 };

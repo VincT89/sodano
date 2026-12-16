@@ -6,7 +6,7 @@
 const IT = {
   privacy: {
     title: 'Privacy Policy',
-    updated: 'Ultimo aggiornamento: novembre 2026',
+    updated: 'Ultimo aggiornamento: dicembre 2026',
     sections: [
       ['1. Titolare del trattamento', 'La presente informativa è resa ai sensi dell’art. 13 del Regolamento UE 2016/679 (GDPR) da Sodano Consulting S.R.L., con sede in Via Eduardo De Filippo, 4 – 70010 Valenzano (BA), P.IVA 08962440726, in qualità di Titolare del trattamento. Contatti: info@sodanoconsulting.it – PEC sodanoconsulting@pec.it.'],
       ['2. Dati raccolti', 'Dati di navigazione: indirizzo IP, tipo di browser, sistema operativo, orario e durata della visita. Dati forniti volontariamente tramite il modulo contatti: nome, azienda, email, telefono e contenuto del messaggio. Cookie: tecnici e, solo con il tuo consenso, analitici e di profilazione (vedi Cookie Policy).'],
@@ -14,7 +14,8 @@ const IT = {
       ['4. Base giuridica', 'Esecuzione di misure precontrattuali su richiesta dell’interessato (art. 6.1.b GDPR) per le richieste di contatto; consenso (art. 6.1.a GDPR) per statistiche e marketing; obblighi di legge ove applicabili.'],
       ['5. Conservazione', 'I dati sono conservati per il tempo necessario alle finalità indicate o per il periodo previsto dalla legge. I dati del modulo contatti vengono conservati per il tempo necessario a gestire la richiesta e l’eventuale rapporto che ne deriva.'],
       ['6. Destinatari', 'Fornitori di servizi tecnologici (hosting, posta elettronica), società partner e piattaforme digitali (Google, Meta), nominati ove necessario responsabili del trattamento. Alcuni fornitori possono trattare dati fuori dall’UE con le garanzie previste dagli artt. 44 e seguenti del GDPR.'],
-      ['7. Diritti dell’interessato', 'Puoi chiedere in qualsiasi momento accesso, rettifica, cancellazione, limitazione, portabilità dei dati e opporti al trattamento, oltre a revocare il consenso senza pregiudicare la liceità del trattamento precedente. Scrivi a info@sodanoconsulting.it. Hai inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it).']
+      ['7. Candidature spontanee', 'Se invii una candidatura dalla pagina “Lavora con noi” trattiamo i dati che ci fornisci (nome, email, telefono, area di interesse, presentazione e curriculum vitae) solo per valutare il tuo profilo ed eventualmente contattarti per una selezione. Base giuridica: misure precontrattuali su tua richiesta (art. 6.1.b GDPR) e art. 111-bis del Codice privacy (D.Lgs. 196/2003). Ti chiediamo di non inserire nel CV dati particolari, ad esempio sulla salute, se non strettamente necessari. Il CV ci arriva per email, non resta sul server del sito ed è consultato solo dalle persone che si occupano della selezione. Conserviamo la candidatura per 12 mesi dalla ricezione e poi la cancelliamo, salvo tua richiesta di cancellazione anticipata.'],
+      ['8. Diritti dell’interessato', 'Puoi chiedere in qualsiasi momento accesso, rettifica, cancellazione, limitazione, portabilità dei dati e opporti al trattamento, oltre a revocare il consenso senza pregiudicare la liceità del trattamento precedente. Scrivi a info@sodanoconsulting.it. Hai inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it).']
     ]
   },
   cookie: {
@@ -37,7 +38,7 @@ const IT = {
 const EN = {
   privacy: {
     title: 'Privacy Policy',
-    updated: 'Last updated: November 2026',
+    updated: 'Last updated: December 2026',
     sections: [
       ['1. Data controller', 'This notice is provided under Art. 13 of EU Regulation 2016/679 (GDPR) by Sodano Consulting S.R.L., Via Eduardo De Filippo, 4 – 70010 Valenzano (BA), Italy, VAT no. IT08962440726, as data controller. Contact: info@sodanoconsulting.it – certified email sodanoconsulting@pec.it.'],
       ['2. Data collected', 'Browsing data: IP address, browser type, operating system, time and duration of the visit. Data you provide through the contact form: name, company, email, phone number and message. Cookies: technical cookies and, only with your consent, analytics and profiling cookies (see Cookie Policy).'],
@@ -45,7 +46,8 @@ const EN = {
       ['4. Legal basis', 'Pre-contractual measures taken at your request (Art. 6.1.b GDPR) for contact requests; consent (Art. 6.1.a GDPR) for statistics and marketing; legal obligations where applicable.'],
       ['5. Retention', 'Data is kept for as long as needed for the purposes above or as required by law. Contact form data is kept for as long as needed to handle the request and any resulting relationship.'],
       ['6. Recipients', 'Technology providers (hosting, email), partner companies and digital platforms (Google, Meta), appointed as processors where required. Some providers may process data outside the EU with the safeguards of Art. 44 et seq. GDPR.'],
-      ['7. Your rights', 'You may at any time request access, rectification, erasure, restriction or portability of your data, object to processing and withdraw your consent without affecting prior processing. Write to info@sodanoconsulting.it. You may also lodge a complaint with the Italian Data Protection Authority (www.garanteprivacy.it) or your local authority.']
+      ['7. Job applications', 'If you send an application from the “Careers” page, we process the data you provide (name, email, phone, area of interest, introduction and CV) only to assess your profile and, if relevant, contact you for a selection process. Legal basis: pre-contractual measures at your request (Art. 6.1.b GDPR) and Art. 111-bis of the Italian Privacy Code (Legislative Decree 196/2003). Please do not include special categories of data in your CV, such as health data, unless strictly necessary. Your CV reaches us by email, is not stored on the website server and is only seen by the people handling recruitment. We keep applications for 12 months from receipt and then delete them, unless you ask us to delete yours sooner.'],
+      ['8. Your rights', 'You may at any time request access, rectification, erasure, restriction or portability of your data, object to processing and withdraw your consent without affecting prior processing. Write to info@sodanoconsulting.it. You may also lodge a complaint with the Italian Data Protection Authority (www.garanteprivacy.it) or your local authority.']
     ]
   },
   cookie: {
@@ -68,7 +70,7 @@ const EN = {
 const DE = {
   privacy: {
     title: 'Datenschutzerklärung',
-    updated: 'Stand: November 2026',
+    updated: 'Stand: Dezember 2026',
     sections: [
       ['1. Verantwortlicher', 'Diese Information erfolgt gemäß Art. 13 der Verordnung (EU) 2016/679 (DSGVO) durch Sodano Consulting S.R.L., Via Eduardo De Filippo, 4 – 70010 Valenzano (BA), Italien, USt-IdNr. IT08962440726, als Verantwortlicher. Kontakt: info@sodanoconsulting.it – zertifizierte E-Mail sodanoconsulting@pec.it.'],
       ['2. Erhobene Daten', 'Nutzungsdaten: IP-Adresse, Browsertyp, Betriebssystem, Zeitpunkt und Dauer des Besuchs. Über das Kontaktformular freiwillig angegebene Daten: Name, Unternehmen, E-Mail, Telefon und Nachricht. Cookies: technische Cookies sowie – nur mit Ihrer Einwilligung – Analyse- und Profiling-Cookies (siehe Cookie-Richtlinie).'],
@@ -76,7 +78,8 @@ const DE = {
       ['4. Rechtsgrundlage', 'Vorvertragliche Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO) für Kontaktanfragen; Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) für Statistik und Marketing; gesetzliche Pflichten, soweit anwendbar.'],
       ['5. Speicherdauer', 'Die Daten werden so lange gespeichert, wie es für die genannten Zwecke erforderlich oder gesetzlich vorgeschrieben ist. Daten aus dem Kontaktformular werden für die Bearbeitung der Anfrage und eine daraus entstehende Geschäftsbeziehung gespeichert.'],
       ['6. Empfänger', 'Technische Dienstleister (Hosting, E-Mail), Partnerunternehmen und digitale Plattformen (Google, Meta), soweit erforderlich als Auftragsverarbeiter. Einige Anbieter können Daten außerhalb der EU mit den Garantien der Art. 44 ff. DSGVO verarbeiten.'],
-      ['7. Ihre Rechte', 'Sie können jederzeit Auskunft, Berichtigung, Löschung, Einschränkung und Übertragbarkeit Ihrer Daten verlangen, der Verarbeitung widersprechen und Ihre Einwilligung widerrufen, ohne dass die Rechtmäßigkeit der bisherigen Verarbeitung berührt wird. Schreiben Sie an info@sodanoconsulting.it. Sie haben außerdem das Recht auf Beschwerde bei einer Aufsichtsbehörde (z. B. Garante per la protezione dei dati personali oder Ihrer zuständigen Behörde).']
+      ['7. Bewerbungen', 'Wenn Sie über die Seite „Karriere“ eine Bewerbung senden, verarbeiten wir die angegebenen Daten (Name, E-Mail, Telefon, Interessensgebiet, Vorstellung und Lebenslauf) nur, um Ihr Profil zu prüfen und Sie gegebenenfalls für ein Auswahlverfahren zu kontaktieren. Rechtsgrundlage: vorvertragliche Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO) und Art. 111-bis des italienischen Datenschutzgesetzes (Gesetzesdekret 196/2003). Bitte nehmen Sie keine besonderen Kategorien personenbezogener Daten, etwa Gesundheitsdaten, in Ihren Lebenslauf auf, sofern nicht unbedingt nötig. Ihr Lebenslauf erreicht uns per E-Mail, wird nicht auf dem Server der Website gespeichert und nur von den mit der Auswahl befassten Personen eingesehen. Wir bewahren Bewerbungen 12 Monate ab Eingang auf und löschen sie danach, sofern Sie nicht vorher die Löschung verlangen.'],
+      ['8. Ihre Rechte', 'Sie können jederzeit Auskunft, Berichtigung, Löschung, Einschränkung und Übertragbarkeit Ihrer Daten verlangen, der Verarbeitung widersprechen und Ihre Einwilligung widerrufen, ohne dass die Rechtmäßigkeit der bisherigen Verarbeitung berührt wird. Schreiben Sie an info@sodanoconsulting.it. Sie haben außerdem das Recht auf Beschwerde bei einer Aufsichtsbehörde (z. B. Garante per la protezione dei dati personali oder Ihrer zuständigen Behörde).']
     ]
   },
   cookie: {
@@ -99,7 +102,7 @@ const DE = {
 const NL = {
   privacy: {
     title: 'Privacybeleid',
-    updated: 'Laatst bijgewerkt: november 2026',
+    updated: 'Laatst bijgewerkt: december 2026',
     sections: [
       ['1. Verwerkingsverantwoordelijke', 'Deze informatie wordt verstrekt op grond van art. 13 van Verordening (EU) 2016/679 (AVG) door Sodano Consulting S.R.L., Via Eduardo De Filippo, 4 – 70010 Valenzano (BA), Italië, btw-nr. IT08962440726, als verwerkingsverantwoordelijke. Contact: info@sodanoconsulting.it – gecertificeerde e-mail sodanoconsulting@pec.it.'],
       ['2. Verzamelde gegevens', 'Surfgegevens: IP-adres, browsertype, besturingssysteem, tijdstip en duur van het bezoek. Gegevens die u via het contactformulier verstrekt: naam, bedrijf, e-mail, telefoon en bericht. Cookies: technische cookies en – alleen met uw toestemming – analytische en profileringscookies (zie Cookiebeleid).'],
@@ -107,7 +110,8 @@ const NL = {
       ['4. Rechtsgrond', 'Precontractuele maatregelen op uw verzoek (art. 6 lid 1 sub b AVG) voor contactaanvragen; toestemming (art. 6 lid 1 sub a AVG) voor statistiek en marketing; wettelijke verplichtingen waar van toepassing.'],
       ['5. Bewaartermijn', 'Gegevens worden bewaard zolang nodig is voor de genoemde doeleinden of wettelijk verplicht is. Gegevens uit het contactformulier worden bewaard zolang nodig is om de aanvraag en een eventuele daaruit voortvloeiende relatie af te handelen.'],
       ['6. Ontvangers', 'Technologieleveranciers (hosting, e-mail), partnerbedrijven en digitale platforms (Google, Meta), waar nodig aangesteld als verwerker. Sommige leveranciers kunnen gegevens buiten de EU verwerken met de waarborgen van art. 44 e.v. AVG.'],
-      ['7. Uw rechten', 'U kunt op elk moment inzage, rectificatie, wissing, beperking en overdraagbaarheid van uw gegevens vragen, bezwaar maken tegen de verwerking en uw toestemming intrekken, zonder dat dit de rechtmatigheid van eerdere verwerking aantast. Schrijf naar info@sodanoconsulting.it. U kunt ook een klacht indienen bij een toezichthouder (bijv. de Italiaanse Garante of de Autoriteit Persoonsgegevens).']
+      ['7. Sollicitaties', 'Als u via de pagina “Werken bij” een sollicitatie stuurt, verwerken wij de gegevens die u verstrekt (naam, e-mail, telefoon, interessegebied, introductie en cv) alleen om uw profiel te beoordelen en u eventueel te benaderen voor een selectieprocedure. Rechtsgrond: precontractuele maatregelen op uw verzoek (art. 6.1.b AVG) en art. 111-bis van de Italiaanse privacywet (wetsbesluit 196/2003). Neem in uw cv geen bijzondere persoonsgegevens op, zoals gezondheidsgegevens, tenzij strikt noodzakelijk. Uw cv bereikt ons per e-mail, wordt niet op de server van de website bewaard en wordt alleen ingezien door de mensen die de selectie verzorgen. Wij bewaren sollicitaties 12 maanden na ontvangst en verwijderen ze daarna, tenzij u eerder om verwijdering vraagt.'],
+      ['8. Uw rechten', 'U kunt op elk moment inzage, rectificatie, wissing, beperking en overdraagbaarheid van uw gegevens vragen, bezwaar maken tegen de verwerking en uw toestemming intrekken, zonder dat dit de rechtmatigheid van eerdere verwerking aantast. Schrijf naar info@sodanoconsulting.it. U kunt ook een klacht indienen bij een toezichthouder (bijv. de Italiaanse Garante of de Autoriteit Persoonsgegevens).']
     ]
   },
   cookie: {

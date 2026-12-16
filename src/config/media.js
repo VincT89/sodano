@@ -35,9 +35,12 @@ export const CONTACTS = {
   pec: 'sodanoconsulting@pec.it',
   offices: [
     { key: 'officeAdmin', city: 'Valenzano (BA)', address: 'Via Eduardo De Filippo, 4 · 70010 Valenzano (BA)', phone: '+39 334 104 3006', phoneHref: 'tel:+393341043006' },
-    { key: 'officeSales', city: 'Roma', address: 'Via Saluzzo, 76 · 00182 Roma (RM)', phone: '06 8339 0516', phoneHref: 'tel:+390683390516' }
+    { key: 'officeOps', city: 'Valenzano (BA)', address: 'Via Rocco Scotellaro, 3 · 70010 Valenzano (BA)', phone: '+39 334 104 3006', phoneHref: 'tel:+393341043006' }
   ]
 };
+
+/* Sedi con numero diverso: dove si elencano solo i telefoni lo stesso numero compare una volta */
+export const OFFICE_PHONES = CONTACTS.offices.filter((o, i, a) => a.findIndex((x) => x.phone === o.phone) === i);
 
 /* Anno di fondazione: gli anni di esperienza si calcolano da qui. */
 export const FOUNDED = 2015;

@@ -12,7 +12,8 @@ export const MENU_TEXT = {
     backup: 'Copie automatiche, verificate, in più posti',
     security: 'Misure concrete contro attacchi ed errori',
     hardware: 'Computer, server e apparati di rete',
-    hub: 'Tutti i nostri software SaaS'
+    hub: 'La famiglia dei nostri gestionali in cloud',
+    intel: 'La dashboard intelligente che si adatta ai tuoi dati'
   },
   en: {
     websites: 'Sites that bring enquiries and sales',
@@ -26,7 +27,8 @@ export const MENU_TEXT = {
     backup: 'Automatic, tested copies in several places',
     security: 'Concrete measures against attacks and mistakes',
     hardware: 'Computers, servers and network equipment',
-    hub: 'All our SaaS software'
+    hub: 'Our family of cloud management software',
+    intel: 'The smart dashboard that adapts to your data'
   },
   de: {
     websites: 'Websites, die Anfragen und Umsatz bringen',
@@ -40,7 +42,8 @@ export const MENU_TEXT = {
     backup: 'Automatische, geprüfte Kopien an mehreren Orten',
     security: 'Konkrete Maßnahmen gegen Angriffe und Fehler',
     hardware: 'Computer, Server und Netzwerktechnik',
-    hub: 'Alle unsere SaaS-Lösungen'
+    hub: 'Unsere Familie von Cloud-Verwaltungssoftware',
+    intel: 'Das intelligente Dashboard, das sich Ihren Daten anpasst'
   },
   nl: {
     websites: 'Sites die aanvragen en verkoop opleveren',
@@ -54,6 +57,7 @@ export const MENU_TEXT = {
     backup: 'Automatische, geteste kopieën op meerdere plekken',
     security: 'Concrete maatregelen tegen aanvallen en fouten',
     hardware: 'Computers, servers en netwerkapparatuur',
-    hub: 'Al onze SaaS-software'
+    hub: 'Onze familie cloudbeheersoftware',
+    intel: 'Het slimme dashboard dat zich aanpast aan uw gegevens'
   }
 };

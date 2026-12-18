@@ -2,7 +2,7 @@
 export const TRANSLATIONS = {
   it: {
     clientsLabel: 'Alcuni dei nostri clienti',
-    navAbout: 'Azienda', navServices: 'Servizi', navMap: 'Paesi', navContact: 'Contatti', menuOpen: 'Menu', menuClose: 'Chiudi',
+    sCustom: 'Ogni progetto è su misura: partiamo dalle tue esigenze e costruiamo la soluzione intorno a come lavori, non il contrario.', navAbout: 'Azienda', navServices: 'Servizi', navMap: 'Paesi', navContact: 'Contatti', menuOpen: 'Menu', menuClose: 'Chiudi',
     heroEyebrow: 'Partner tecnologico per PMI e PA · dal 2015',
     w1: 'Strategia.', w2: 'Innovazione.', w3: 'Performance.',
     scrollHint: 'Scorri per entrare',
@@ -17,7 +17,7 @@ export const TRANSLATIONS = {
     stat1: 'Clienti soddisfatti', stat2: 'Anni di esperienza', stat3: 'Progetti realizzati',
     servTitle: 'Tre competenze, un solo partner.',
     back: 'Torna alla postazione',
-    dev: { desc: 'Software su misura che fa lavorare meglio la tua azienda.', items: ['Siti web ed e-commerce', 'Web app e gestionali', 'Integrazioni e API', 'Business intelligence e AI', 'App mobile'] },
+    dev: { desc: 'Software su misura che fa lavorare meglio la tua azienda.', items: ['Siti web ed e-commerce', 'Web app e gestionali', 'Integrazioni e API', 'Business intelligence e IA', 'App mobile'] },
     sol: { desc: "Gestionali in cloud già pronti, da attivare e adattare al tuo modo di lavorare.", cta: "Tutte le soluzioni" },
     sys: { desc: 'Infrastrutture solide, sicure e sempre disponibili.', items: ['Infrastrutture IT e reti', 'Hosting e server', 'Cloud computing', 'Backup e archiviazione', 'Sicurezza informatica'] },
     mapTitle: 'Scegli il tuo paese.',
@@ -40,7 +40,7 @@ export const TRANSLATIONS = {
   },
   en: {
     clientsLabel: 'Some of our clients',
-    navAbout: 'Company', navServices: 'Services', navMap: 'Countries', navContact: 'Contact', menuOpen: 'Menu', menuClose: 'Close',
+    sCustom: 'Every project is tailor-made: we start from your needs and build the solution around the way you work, not the other way round.', navAbout: 'Company', navServices: 'Services', navMap: 'Countries', navContact: 'Contact', menuOpen: 'Menu', menuClose: 'Close',
     heroEyebrow: 'Technology partner for businesses and public sector · since 2015',
     w1: 'Strategy.', w2: 'Innovation.', w3: 'Performance.',
     scrollHint: 'Scroll to enter',
@@ -78,7 +78,7 @@ export const TRANSLATIONS = {
   },
   de: {
     clientsLabel: 'Einige unserer Kunden',
-    navAbout: 'Unternehmen', navServices: 'Leistungen', navMap: 'Länder', navContact: 'Kontakt', menuOpen: 'Menü', menuClose: 'Schließen',
+    sCustom: 'Jedes Projekt ist maßgeschneidert: Wir gehen von Ihren Anforderungen aus und bauen die Lösung um Ihre Arbeitsweise herum, nicht umgekehrt.', navAbout: 'Unternehmen', navServices: 'Leistungen', navMap: 'Länder', navContact: 'Kontakt', menuOpen: 'Menü', menuClose: 'Schließen',
     heroEyebrow: 'Technologiepartner für KMU und öffentliche Verwaltung · seit 2015',
     w1: 'Strategie.', w2: 'Innovation.', w3: 'Performance.',
     scrollHint: 'Scrollen zum Eintauchen',
@@ -116,7 +116,7 @@ export const TRANSLATIONS = {
   },
   nl: {
     clientsLabel: 'Enkele van onze klanten',
-    navAbout: 'Bedrijf', navServices: 'Diensten', navMap: 'Landen', navContact: 'Contact', menuOpen: 'Menu', menuClose: 'Sluiten',
+    sCustom: 'Elk project is maatwerk: we vertrekken vanuit uw behoeften en bouwen de oplossing rond uw manier van werken, niet andersom.', navAbout: 'Bedrijf', navServices: 'Diensten', navMap: 'Landen', navContact: 'Contact', menuOpen: 'Menu', menuClose: 'Sluiten',
     heroEyebrow: 'Technologiepartner voor mkb en overheid · sinds 2015',
     w1: 'Strategie.', w2: 'Innovatie.', w3: 'Performance.',
     scrollHint: 'Scroll om binnen te gaan',

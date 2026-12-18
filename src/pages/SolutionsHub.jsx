@@ -2,15 +2,16 @@ import { useEffect, useRef, useState } from 'react';
 import { useLang } from '../i18n/LanguageContext.jsx';
 import { Link } from '../router/Router.jsx';
 import { pathFor, liveSolutions } from '../router/routes.js';
-import { R4_TEXT, R4_VIDEO, kindOf } from '../content/r4core.js';
-import { prefersReducedMotion } from '../hooks/useReveal.js';
+import { R4_TEXT, kindOf } from '../content/r4core.js';
+import { INTEL_TEXT } from '../content/r4intel.js';
 import Reveal from '../components/Reveal.jsx';
 import Split from '../components/Split.jsx';
 import Ph from './Ph.jsx';
+import DemoVideo from '../components/DemoVideo.jsx';
 import { LOGO_PATH } from '../components/logoPath.js';
 
 /* r4-core: la famiglia dei gestionali. In apertura una "costellazione": il nucleo AI al centro,
-   le versioni e r4 Intelligence intorno, collegati da flussi di dati; poi le versioni e il video. */
+   le versioni e R4 Intelligence intorno, collegati da flussi di dati; poi le versioni e il video. */
 
 // posizioni dei nodi in frazioni del riquadro: largo (desktop) e stretto (telefono)
 const WIDE = [[0.22, 0.13], [0.78, 0.13], [0.22, 0.87], [0.78, 0.87]];
@@ -93,7 +94,7 @@ function Constellation({ nodes, r, head }) {
               <ellipse rx="56" ry="18" transform="rotate(60)" />
               <ellipse rx="56" ry="18" transform="rotate(-60)" />
             </svg>
-            <span className="r4-core-name">r4-core</span>
+            <span className="r4-core-name">R4-core</span>
           </div>
 
           {nodes.map((n, i) => (
@@ -128,52 +129,13 @@ function Constellation({ nodes, r, head }) {
   );
 }
 
-function DemoVideo({ label }) {
-  const box = useRef(null);
-  const ref = useRef(null);
-  // parte da solo (senza audio) quando è in vista e si ferma quando esce; i comandi restano per audio e pausa
-  useEffect(() => {
-    const v = ref.current;
-    const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) v.play().catch(() => {});
-      else v.pause();
-    }, { threshold: 0.25 });
-    io.observe(v);
-    return () => io.disconnect();
-  }, []);
-  // entrando nello schermo lo schermo si raddrizza e si allarga (--p da 0 a 1)
-  useEffect(() => {
-    const el = box.current;
-    if (prefersReducedMotion()) { el.style.setProperty('--p', 1); return; }
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      const r = el.getBoundingClientRect();
-      const p = Math.min(1, Math.max(0, (window.innerHeight - r.top) / (window.innerHeight * 0.6)));
-      el.style.setProperty('--p', p.toFixed(3));
-    };
-    const onScroll = () => { if (!raf) raf = requestAnimationFrame(update); };
-    update();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(raf); };
-  }, []);
-  return (
-    <div className="r4-video-stage" ref={box}>
-      <div className="r4-video">
-        <video ref={ref} src={R4_VIDEO.src} poster={R4_VIDEO.poster} width={R4_VIDEO.w} height={R4_VIDEO.h} muted loop playsInline autoPlay controls preload="metadata" aria-label={label} />
-      </div>
-    </div>
-  );
-}
-
 export default function SolutionsHub() {
   const { t, lang } = useLang();
   const r = R4_TEXT[lang];
   const items = liveSolutions(lang);
   const nodes = [
     ...items.slice(0, 3).map((s) => ({ id: s.id, name: s.content[lang].name, kind: kindOf(s.id), note: r.notes[s.id], to: pathFor('solution', lang, s.id) })),
-    { id: 'intel', name: r.intel.name, kind: 'ai', note: r.intel.lead, to: '#r4-intelligence' }
+    { id: 'intel', name: r.intel.name, kind: 'ai', note: r.intel.lead, to: pathFor('intel', lang) }
   ];
 
   return (
@@ -222,6 +184,18 @@ export default function SolutionsHub() {
         </div>
       </section>
 
+      <section className="r4-sec r4-custom" aria-labelledby="r4-custom-title">
+        <div className="wrap">
+          <Reveal className="r4-sec-head">
+            <h2 id="r4-custom-title">{r.custom.title}</h2>
+            <p className="lead">{r.custom.lead}</p>
+          </Reveal>
+          <ul className="r4-points">
+            {r.custom.points.map((p) => <li key={p.t}><h3>{p.t}</h3><p>{p.d}</p></li>)}
+          </ul>
+        </div>
+      </section>
+
       <section className="r4-sec r4-intel" id="r4-intelligence" aria-labelledby="r4-intel-title">
         <div className="wrap">
           <Reveal className="r4-intel-head">
@@ -240,6 +214,9 @@ export default function SolutionsHub() {
               </li>
             ))}
           </ul>
+          <div className="r4-intel-more">
+            <Link className="btn btn-primary" to={pathFor('intel', lang)}>{INTEL_TEXT[lang].more} →</Link>
+          </div>
         </div>
       </section>
 

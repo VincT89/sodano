@@ -1,18 +1,18 @@
-/* r4-Parking, r4-Agency e r4-Insurance – testi in inglese, tedesco e olandese. Immagini e struttura vengono dalla versione italiana
+/* R4-Parking, R4-Agency e R4-Insurance – testi in inglese, tedesco e olandese. Immagini e struttura vengono dalla versione italiana
    (vedi translateSolution in ../solutions.js): qui ci sono solo i testi, compresi i testi alternativi. */
 export default {
   r4parking: {
     en: {
       slug: 'r4-parking',
-      metaTitle: 'r4-Parking – Cloud management software for airport parking, garages and shuttles',
+      metaTitle: 'R4-Parking – Cloud management software for airport parking, garages and shuttles',
       metaDesc: 'Cloud-based SaaS management software for airport parking, garages and shuttles: bookings, availability, customers, subscriptions, shuttle planning, sales channels and e-invoicing.',
       tagline: 'Cloud management software for airport parking, garages and shuttles',
       lead: 'Bookings, availability, customers, check-ins and check-outs, subscriptions, shuttles, payments and documents in a single cloud-based system, designed for the daily work of anyone running a car park.',
-      heroAlt: 'r4-Parking dashboard with occupancy, today’s movements and booking channels',
+      heroAlt: 'R4-Parking dashboard with occupancy, today’s movements and booking channels',
       audience: {
         title: 'Who it is for',
         text: [
-          'r4-Parking is designed for car parks and garages, especially those offering parking and a shuttle to the airport. Staff work on the selected car park: they check the day’s schedule, update bookings and follow the status of services.',
+          'R4-Parking is designed for car parks and garages, especially those offering parking and a shuttle to the airport. Staff work on the selected car park: they check the day’s schedule, update bookings and follow the status of services.',
           'One account can include several car parks with shared users and customer records, or separate facilities with dedicated access: anyone working across facilities switches between them with a selector. It is SaaS software: it runs in the cloud and is used in the browser, with nothing to install.'
         ]
       },
@@ -36,7 +36,7 @@ export default {
       integrations: {
         title: 'Channels and integrations',
         text: [
-          'r4-Parking connects to the main airport parking booking portals: bookings are imported automatically, matched to the car park’s categories and kept aligned with scheduled synchronisations. Manual corrections made by staff are preserved.',
+          'R4-Parking connects to the main airport parking booking portals: bookings are imported automatically, matched to the car park’s categories and kept aligned with scheduled synchronisations. Manual corrections made by staff are preserved.',
           'Online payments, e-invoicing and WhatsApp messages are activated according to the services each car park chooses.'
         ],
         groups: [
@@ -48,11 +48,11 @@ export default {
       devices: {
         title: 'On smartphones too',
         text: 'Menus, forms and tables adapt to computers, tablets and smartphones: staff check the schedule and update bookings wherever they are. The interface is available in Italian, English and Dutch.',
-        shotAlts: ['r4-Parking dashboard on a smartphone', 'Bookings on a smartphone']
+        shotAlts: ['R4-Parking dashboard on a smartphone', 'Bookings on a smartphone']
       },
       screenshotsNote: 'Demo screenshots with sample data.',
       faq: [
-        { q: 'Do we need to install anything?', a: 'No: r4-Parking runs in the browser, on computers, tablets and smartphones.' },
+        { q: 'Do we need to install anything?', a: 'No: R4-Parking runs in the browser, on computers, tablets and smartphones.' },
         { q: 'Can we manage several car parks?', a: 'Yes. One account can include several car parks with shared users and customer records; anyone with access to several facilities switches between them with a selector.' },
         { q: 'Does it connect to booking portals?', a: 'Yes, with Parkos and ParkingMyCar. Bookings are imported and synchronised automatically; activation depends on enablement with each portal.' },
         { q: 'Can customers book from our website?', a: 'Yes: each car park has a public booking form with availability check and price before confirmation, and can accept payments online or on site.' },
@@ -61,15 +61,15 @@ export default {
     },
     de: {
       slug: 'r4-parking',
-      metaTitle: 'r4-Parking – Cloud-Verwaltungssoftware für Flughafenparkplätze, Garagen und Shuttles',
+      metaTitle: 'R4-Parking – Cloud-Verwaltungssoftware für Flughafenparkplätze, Garagen und Shuttles',
       metaDesc: 'SaaS-Verwaltungssoftware in der Cloud für Flughafenparkplätze, Garagen und Shuttles: Buchungen, Verfügbarkeit, Kunden, Abonnements, Shuttleplanung, Vertriebskanäle und E-Rechnungen.',
       tagline: 'Cloud-Verwaltungssoftware für Flughafenparkplätze, Garagen und Shuttles',
       lead: 'Buchungen, Verfügbarkeit, Kunden, Ein- und Ausfahrten, Abonnements, Shuttles, Zahlungen und Dokumente in einer einzigen Cloud-Software – gemacht für den Arbeitsalltag eines Parkplatzbetreibers.',
-      heroAlt: 'Dashboard von r4-Parking mit Belegung, Bewegungen des Tages und Buchungskanälen',
+      heroAlt: 'Dashboard von R4-Parking mit Belegung, Bewegungen des Tages und Buchungskanälen',
       audience: {
         title: 'Für wen es ist',
         text: [
-          'r4-Parking ist für Parkplätze und Garagen gedacht, besonders für Anbieter von Parken mit Shuttle zum Flughafen. Das Personal arbeitet auf dem ausgewählten Parkplatz: Es sieht den Tagesplan, aktualisiert Buchungen und verfolgt den Stand der Leistungen.',
+          'R4-Parking ist für Parkplätze und Garagen gedacht, besonders für Anbieter von Parken mit Shuttle zum Flughafen. Das Personal arbeitet auf dem ausgewählten Parkplatz: Es sieht den Tagesplan, aktualisiert Buchungen und verfolgt den Stand der Leistungen.',
           'Eine Verwaltung kann mehrere Parkplätze mit gemeinsamen Benutzern und Kundendaten umfassen oder getrennte Standorte mit eigenen Zugängen: Wer an mehreren Standorten arbeitet, wechselt über eine Auswahl. Als SaaS-Software läuft es in der Cloud und wird im Browser genutzt, ohne Installation.'
         ]
       },
@@ -93,7 +93,7 @@ export default {
       integrations: {
         title: 'Kanäle und Integrationen',
         text: [
-          'r4-Parking verbindet sich mit den wichtigsten Buchungsportalen für Flughafenparken: Buchungen werden automatisch importiert, den Kategorien des Parkplatzes zugeordnet und durch geplante Synchronisationen aktuell gehalten. Manuelle Korrekturen des Personals bleiben erhalten.',
+          'R4-Parking verbindet sich mit den wichtigsten Buchungsportalen für Flughafenparken: Buchungen werden automatisch importiert, den Kategorien des Parkplatzes zugeordnet und durch geplante Synchronisationen aktuell gehalten. Manuelle Korrekturen des Personals bleiben erhalten.',
           'Online-Zahlungen, E-Rechnungen und WhatsApp-Nachrichten werden je nach den Diensten aktiviert, die jeder Parkplatz wählt.'
         ],
         groups: [
@@ -105,11 +105,11 @@ export default {
       devices: {
         title: 'Auch auf dem Smartphone',
         text: 'Menüs, Formulare und Tabellen passen sich an Computer, Tablet und Smartphone an: Das Personal sieht den Plan und aktualisiert Buchungen, wo immer es ist. Die Oberfläche ist auf Italienisch, Englisch und Niederländisch verfügbar.',
-        shotAlts: ['Dashboard von r4-Parking auf dem Smartphone', 'Buchungen auf dem Smartphone']
+        shotAlts: ['Dashboard von R4-Parking auf dem Smartphone', 'Buchungen auf dem Smartphone']
       },
       screenshotsNote: 'Demo-Screenshots mit Beispieldaten.',
       faq: [
-        { q: 'Muss man etwas installieren?', a: 'Nein: r4-Parking läuft im Browser, auf Computer, Tablet und Smartphone.' },
+        { q: 'Muss man etwas installieren?', a: 'Nein: R4-Parking läuft im Browser, auf Computer, Tablet und Smartphone.' },
         { q: 'Lassen sich mehrere Parkplätze verwalten?', a: 'Ja. Eine Verwaltung kann mehrere Parkplätze mit gemeinsamen Benutzern und Kundendaten umfassen; wer Zugang zu mehreren Standorten hat, wechselt über eine Auswahl.' },
         { q: 'Ist es mit Buchungsportalen verbunden?', a: 'Ja, mit Parkos und ParkingMyCar. Buchungen werden automatisch importiert und synchronisiert; die Aktivierung hängt von der Freischaltung beim jeweiligen Portal ab.' },
         { q: 'Können Kunden über unsere Website buchen?', a: 'Ja: Jeder Parkplatz hat ein öffentliches Buchungsformular mit Verfügbarkeitsprüfung und Preis vor der Bestätigung und kann Zahlungen online oder vor Ort annehmen.' },
@@ -118,15 +118,15 @@ export default {
     },
     nl: {
       slug: 'r4-parking',
-      metaTitle: 'r4-Parking – Beheersoftware in de cloud voor luchthavenparkeren, garages en shuttles',
+      metaTitle: 'R4-Parking – Beheersoftware in de cloud voor luchthavenparkeren, garages en shuttles',
       metaDesc: 'SaaS-beheersoftware in de cloud voor luchthavenparkeren, garages en shuttles: reserveringen, beschikbaarheid, klanten, abonnementen, shuttleplanning, verkoopkanalen en e-facturatie.',
       tagline: 'Beheersoftware in de cloud voor luchthavenparkeren, garages en shuttles',
       lead: 'Reserveringen, beschikbaarheid, klanten, in- en uitrijden, abonnementen, shuttles, betalingen en documenten in één cloudomgeving, gemaakt voor het dagelijkse werk van wie een parkeerterrein beheert.',
-      heroAlt: 'Dashboard van r4-Parking met bezetting, bewegingen van de dag en boekingskanalen',
+      heroAlt: 'Dashboard van R4-Parking met bezetting, bewegingen van de dag en boekingskanalen',
       audience: {
         title: 'Voor wie',
         text: [
-          'r4-Parking is bedoeld voor parkeerterreinen en garages, vooral voor wie parkeren met een shuttle naar de luchthaven aanbiedt. Medewerkers werken op het geselecteerde parkeerterrein: ze bekijken de dagplanning, werken reserveringen bij en volgen de status van de diensten.',
+          'R4-Parking is bedoeld voor parkeerterreinen en garages, vooral voor wie parkeren met een shuttle naar de luchthaven aanbiedt. Medewerkers werken op het geselecteerde parkeerterrein: ze bekijken de dagplanning, werken reserveringen bij en volgen de status van de diensten.',
           'Eén beheeromgeving kan meerdere parkeerterreinen met gedeelde gebruikers en klantgegevens bevatten, of aparte locaties met eigen toegang: wie op meerdere locaties werkt, wisselt via een keuzemenu. Als SaaS-software draait het in de cloud en werkt het in de browser, zonder installatie.'
         ]
       },
@@ -150,7 +150,7 @@ export default {
       integrations: {
         title: 'Kanalen en koppelingen',
         text: [
-          'r4-Parking koppelt met de belangrijkste boekingsportals voor luchthavenparkeren: reserveringen worden automatisch geïmporteerd, aan de categorieën van het parkeerterrein gekoppeld en actueel gehouden met geplande synchronisaties. Handmatige correcties van medewerkers blijven behouden.',
+          'R4-Parking koppelt met de belangrijkste boekingsportals voor luchthavenparkeren: reserveringen worden automatisch geïmporteerd, aan de categorieën van het parkeerterrein gekoppeld en actueel gehouden met geplande synchronisaties. Handmatige correcties van medewerkers blijven behouden.',
           'Online betalingen, e-facturatie en WhatsApp-berichten worden geactiveerd afhankelijk van de diensten die elk parkeerterrein kiest.'
         ],
         groups: [
@@ -162,11 +162,11 @@ export default {
       devices: {
         title: 'Ook op de smartphone',
         text: 'Menu’s, formulieren en tabellen passen zich aan computer, tablet en smartphone aan: medewerkers bekijken de planning en werken reserveringen bij waar ze ook zijn. De interface is beschikbaar in het Italiaans, Engels en Nederlands.',
-        shotAlts: ['Dashboard van r4-Parking op een smartphone', 'Reserveringen op een smartphone']
+        shotAlts: ['Dashboard van R4-Parking op een smartphone', 'Reserveringen op een smartphone']
       },
       screenshotsNote: 'Demoschermen met voorbeeldgegevens.',
       faq: [
-        { q: 'Moet er iets geïnstalleerd worden?', a: 'Nee: r4-Parking werkt in de browser, op computer, tablet en smartphone.' },
+        { q: 'Moet er iets geïnstalleerd worden?', a: 'Nee: R4-Parking werkt in de browser, op computer, tablet en smartphone.' },
         { q: 'Kunnen we meerdere parkeerterreinen beheren?', a: 'Ja. Eén beheeromgeving kan meerdere parkeerterreinen met gedeelde gebruikers en klantgegevens bevatten; wie toegang heeft tot meerdere locaties wisselt via een keuzemenu.' },
         { q: 'Is het gekoppeld aan boekingsportals?', a: 'Ja, aan Parkos en ParkingMyCar. Reserveringen worden automatisch geïmporteerd en gesynchroniseerd; de activering hangt af van de inschakeling bij elk portal.' },
         { q: 'Kunnen klanten via onze website reserveren?', a: 'Ja: elk parkeerterrein heeft een openbaar reserveringsformulier met beschikbaarheidscontrole en prijs vóór bevestiging, en kan online of ter plaatse betalingen ontvangen.' },
@@ -177,15 +177,15 @@ export default {
   r4agency: {
     en: {
       slug: 'r4-agency',
-      metaTitle: 'r4-Agency – Management software for communication and marketing agencies',
+      metaTitle: 'R4-Agency – Management software for communication and marketing agencies',
       metaDesc: 'Management software for communication agencies: clients, projects, tasks, tickets, calendar, social campaigns with AI-generated content, editorial plan, quotes, invoices and hosting.',
       tagline: 'Management software for communication and marketing agencies',
       lead: 'Clients, projects, tasks, tickets, calendar, social campaigns, quotes and invoices in a single system, with an AI assistant that drafts text and images for social content. Designed to coordinate the daily work of an agency and its team.',
-      heroAlt: 'r4-Agency dashboard with financial and operational trends',
+      heroAlt: 'R4-Agency dashboard with financial and operational trends',
       audience: {
         title: 'Who it is for',
         text: [
-          'r4-Agency is designed for communication, marketing and web development agencies that handle several clients and projects at once. Administration, marketing, developers, designers and photographers work in the same environment, each on the projects they are assigned to.',
+          'R4-Agency is designed for communication, marketing and web development agencies that handle several clients and projects at once. Administration, marketing, developers, designers and photographers work in the same environment, each on the projects they are assigned to.',
           'Each role sees what it needs: administration follows invoices, payments and expenses, marketing follows campaigns and content, the technical team follows tasks, tickets and hosting. It runs in the browser, with nothing to install.'
         ]
       },
@@ -211,7 +211,7 @@ export default {
       integrations: {
         title: 'Integrations',
         text: [
-          'r4-Agency can create each client’s photo and video folders on Nextcloud. Sody’s content generation and the chat assistant run through n8n workflows; the revision of quote texts uses OpenAI.',
+          'R4-Agency can create each client’s photo and video folders on Nextcloud. Sody’s content generation and the chat assistant run through n8n workflows; the revision of quote texts uses OpenAI.',
           'Publishing to Facebook, Instagram and TikTok and sending e-invoices through Aruba are built in: activation requires credentials and testing with each service.'
         ],
         groups: [
@@ -225,11 +225,11 @@ export default {
       devices: {
         title: 'On smartphones too',
         text: 'Menus, forms and tables adapt to computers, tablets and smartphones: the team checks tasks, tickets and deadlines outside the office too.',
-        shotAlts: ['r4-Agency dashboard on a smartphone', 'Tasks on a smartphone']
+        shotAlts: ['R4-Agency dashboard on a smartphone', 'Tasks on a smartphone']
       },
       screenshotsNote: 'Demo screenshots with sample data.',
       faq: [
-        { q: 'Do we need to install anything?', a: 'No: r4-Agency runs in the browser, on computers, tablets and smartphones.' },
+        { q: 'Do we need to install anything?', a: 'No: R4-Agency runs in the browser, on computers, tablets and smartphones.' },
         { q: 'Do clients access the system?', a: 'No. Clients only receive the link to review a single piece of social content; the rest of the work stays inside the agency.' },
         { q: 'Does everyone see everything?', a: 'No. Each role has its own permissions, and people working by project only see the projects they are assigned to.' },
         { q: 'Does it handle e-invoicing?', a: 'It prepares the XML of the standard Italian e-invoice and tracks its outcomes. Sending through Aruba requires an enabled account and testing with the service.' },
@@ -239,15 +239,15 @@ export default {
     },
     de: {
       slug: 'r4-agency',
-      metaTitle: 'r4-Agency – Verwaltungssoftware für Kommunikations- und Marketingagenturen',
+      metaTitle: 'R4-Agency – Verwaltungssoftware für Kommunikations- und Marketingagenturen',
       metaDesc: 'Verwaltungssoftware für Kommunikationsagenturen: Kunden, Projekte, Aufgaben, Tickets, Kalender, Social-Media-Kampagnen mit KI-generierten Inhalten, Redaktionsplan, Angebote, Rechnungen und Hosting.',
       tagline: 'Verwaltungssoftware für Kommunikations- und Marketingagenturen',
       lead: 'Kunden, Projekte, Aufgaben, Tickets, Kalender, Social-Media-Kampagnen, Angebote und Rechnungen in einer einzigen Software, mit einem KI-Assistenten, der Texte und Bilder für Social-Media-Inhalte entwirft – gemacht, um die tägliche Arbeit einer Agentur und ihres Teams zu koordinieren.',
-      heroAlt: 'Dashboard von r4-Agency mit finanzieller und operativer Entwicklung',
+      heroAlt: 'Dashboard von R4-Agency mit finanzieller und operativer Entwicklung',
       audience: {
         title: 'Für wen es ist',
         text: [
-          'r4-Agency ist für Kommunikations-, Marketing- und Webentwicklungsagenturen gedacht, die mehrere Kunden und Projekte gleichzeitig betreuen. Verwaltung, Marketing, Entwickler, Grafiker und Fotografen arbeiten in derselben Umgebung, jeweils an den ihnen zugewiesenen Projekten.',
+          'R4-Agency ist für Kommunikations-, Marketing- und Webentwicklungsagenturen gedacht, die mehrere Kunden und Projekte gleichzeitig betreuen. Verwaltung, Marketing, Entwickler, Grafiker und Fotografen arbeiten in derselben Umgebung, jeweils an den ihnen zugewiesenen Projekten.',
           'Jede Rolle sieht, was sie braucht: Die Verwaltung verfolgt Rechnungen, Zahlungen und Ausgaben, das Marketing Kampagnen und Inhalte, das Technikteam Aufgaben, Tickets und Hosting. Es läuft im Browser, ohne Installation.'
         ]
       },
@@ -273,7 +273,7 @@ export default {
       integrations: {
         title: 'Integrationen',
         text: [
-          'r4-Agency kann für jeden Kunden die Foto- und Videoordner in Nextcloud anlegen. Die Inhaltserstellung von Sody und der Chat-Assistent laufen über n8n-Abläufe; die Überarbeitung der Angebotstexte nutzt OpenAI.',
+          'R4-Agency kann für jeden Kunden die Foto- und Videoordner in Nextcloud anlegen. Die Inhaltserstellung von Sody und der Chat-Assistent laufen über n8n-Abläufe; die Überarbeitung der Angebotstexte nutzt OpenAI.',
           'Die Veröffentlichung auf Facebook, Instagram und TikTok und der Versand von E-Rechnungen über Aruba sind vorbereitet: Die Aktivierung erfordert Zugangsdaten und einen Test mit dem jeweiligen Dienst.'
         ],
         groups: [
@@ -287,11 +287,11 @@ export default {
       devices: {
         title: 'Auch auf dem Smartphone',
         text: 'Menüs, Formulare und Tabellen passen sich an Computer, Tablet und Smartphone an: Das Team sieht Aufgaben, Tickets und Fristen auch außerhalb des Büros.',
-        shotAlts: ['Dashboard von r4-Agency auf dem Smartphone', 'Aufgaben auf dem Smartphone']
+        shotAlts: ['Dashboard von R4-Agency auf dem Smartphone', 'Aufgaben auf dem Smartphone']
       },
       screenshotsNote: 'Demo-Screenshots mit Beispieldaten.',
       faq: [
-        { q: 'Muss man etwas installieren?', a: 'Nein: r4-Agency läuft im Browser, auf Computer, Tablet und Smartphone.' },
+        { q: 'Muss man etwas installieren?', a: 'Nein: R4-Agency läuft im Browser, auf Computer, Tablet und Smartphone.' },
         { q: 'Haben Kunden Zugang zur Software?', a: 'Nein. Kunden erhalten nur den Link, um einen einzelnen Social-Media-Inhalt zu prüfen; die übrige Arbeit bleibt in der Agentur.' },
         { q: 'Sieht jeder alles?', a: 'Nein. Jede Rolle hat eigene Berechtigungen, und wer projektbezogen arbeitet, sieht nur die ihm zugewiesenen Projekte.' },
         { q: 'Unterstützt es E-Rechnungen?', a: 'Es erstellt das XML der italienischen Standard-E-Rechnung und verfolgt die Ergebnisse. Der Versand über Aruba erfordert ein freigeschaltetes Konto und einen Test mit dem Dienst.' },
@@ -301,15 +301,15 @@ export default {
     },
     nl: {
       slug: 'r4-agency',
-      metaTitle: 'r4-Agency – Beheersoftware voor communicatie- en marketingbureaus',
+      metaTitle: 'R4-Agency – Beheersoftware voor communicatie- en marketingbureaus',
       metaDesc: 'Beheersoftware voor communicatiebureaus: klanten, projecten, taken, tickets, agenda, socialmediacampagnes met door AI gemaakte content, redactieplanning, offertes, facturen en hosting.',
       tagline: 'Beheersoftware voor communicatie- en marketingbureaus',
       lead: 'Klanten, projecten, taken, tickets, agenda, socialmediacampagnes, offertes en facturen in één systeem, met een AI-assistent die tekst en beeld voor sociale content opstelt. Gemaakt om het dagelijkse werk van een bureau en zijn team te coördineren.',
-      heroAlt: 'Dashboard van r4-Agency met financiële en operationele ontwikkeling',
+      heroAlt: 'Dashboard van R4-Agency met financiële en operationele ontwikkeling',
       audience: {
         title: 'Voor wie',
         text: [
-          'r4-Agency is bedoeld voor communicatie-, marketing- en webontwikkelingsbureaus die meerdere klanten en projecten tegelijk volgen. Administratie, marketing, ontwikkelaars, ontwerpers en fotografen werken in dezelfde omgeving, elk aan de projecten waaraan ze zijn toegewezen.',
+          'R4-Agency is bedoeld voor communicatie-, marketing- en webontwikkelingsbureaus die meerdere klanten en projecten tegelijk volgen. Administratie, marketing, ontwikkelaars, ontwerpers en fotografen werken in dezelfde omgeving, elk aan de projecten waaraan ze zijn toegewezen.',
           'Elke rol ziet wat nodig is: de administratie volgt facturen, betalingen en uitgaven, marketing volgt campagnes en content, het technische team taken, tickets en hosting. Het werkt in de browser, zonder installatie.'
         ]
       },
@@ -335,7 +335,7 @@ export default {
       integrations: {
         title: 'Koppelingen',
         text: [
-          'r4-Agency kan voor elke klant de foto- en videomappen in Nextcloud aanmaken. Het maken van content door Sody en de chatassistent lopen via n8n-workflows; de herziening van offerteteksten gebruikt OpenAI.',
+          'R4-Agency kan voor elke klant de foto- en videomappen in Nextcloud aanmaken. Het maken van content door Sody en de chatassistent lopen via n8n-workflows; de herziening van offerteteksten gebruikt OpenAI.',
           'Publiceren op Facebook, Instagram en TikTok en het verzenden van e-facturen via Aruba zijn voorbereid: activering vereist inloggegevens en een test met elke dienst.'
         ],
         groups: [
@@ -349,11 +349,11 @@ export default {
       devices: {
         title: 'Ook op de smartphone',
         text: 'Menu’s, formulieren en tabellen passen zich aan computer, tablet en smartphone aan: het team bekijkt taken, tickets en deadlines ook buiten kantoor.',
-        shotAlts: ['Dashboard van r4-Agency op een smartphone', 'Taken op een smartphone']
+        shotAlts: ['Dashboard van R4-Agency op een smartphone', 'Taken op een smartphone']
       },
       screenshotsNote: 'Demoschermen met voorbeeldgegevens.',
       faq: [
-        { q: 'Moet er iets geïnstalleerd worden?', a: 'Nee: r4-Agency werkt in de browser, op computer, tablet en smartphone.' },
+        { q: 'Moet er iets geïnstalleerd worden?', a: 'Nee: R4-Agency werkt in de browser, op computer, tablet en smartphone.' },
         { q: 'Hebben klanten toegang tot het systeem?', a: 'Nee. Klanten krijgen alleen de link om één socialmedia-item te bekijken; de rest van het werk blijft binnen het bureau.' },
         { q: 'Ziet iedereen alles?', a: 'Nee. Elke rol heeft eigen rechten, en wie per project werkt ziet alleen de projecten waaraan hij is toegewezen.' },
         { q: 'Ondersteunt het e-facturatie?', a: 'Het maakt de XML van de standaard Italiaanse e-factuur aan en volgt de uitkomsten. Verzenden via Aruba vereist een geactiveerd account en een test met de dienst.' },
@@ -365,15 +365,15 @@ export default {
   r4insurance: {
     en: {
       slug: 'r4-insurance',
-      metaTitle: 'r4-Insurance – Management software for insurance agencies and intermediaries',
+      metaTitle: 'R4-Insurance – Management software for insurance agencies and intermediaries',
       metaDesc: 'Management software for insurance intermediaries: clients, policies by line, AI reading of contracts and quotes, premium instalments, payments, deadlines, claims, commissions and reports.',
       tagline: 'Management software for insurance agencies and intermediaries',
       lead: 'Clients, policies, quotes, premium instalments, payments, deadlines and claims in a single system, with AI reading of contract and quote PDFs. Designed for the daily work of an intermediary working with several insurers and agencies.',
-      heroAlt: 'r4-Insurance dashboard with instalment status and today’s payments',
+      heroAlt: 'R4-Insurance dashboard with instalment status and today’s payments',
       audience: {
         title: 'Who it is for',
         text: [
-          'r4-Insurance is designed for insurance intermediaries and agencies managing a portfolio of private and business clients with policies in different lines, working with several insurers, agencies and sub-agencies.',
+          'R4-Insurance is designed for insurance intermediaries and agencies managing a portfolio of private and business clients with policies in different lines, working with several insurers, agencies and sub-agencies.',
           'Each client has a record with policies grouped by line, vehicles, documents and deadlines. Operators work on the clients assigned to them, while the administrator has the full picture. It runs in the browser, with nothing to install.'
         ]
       },
@@ -399,11 +399,11 @@ export default {
       devices: {
         title: 'On smartphones too',
         text: 'Menus, forms and tables adapt to computers, tablets and smartphones: instalments, deadlines and claims can be checked outside the office too.',
-        shotAlts: ['r4-Insurance dashboard on a smartphone', 'Deadlines on a smartphone']
+        shotAlts: ['R4-Insurance dashboard on a smartphone', 'Deadlines on a smartphone']
       },
       screenshotsNote: 'Demo screenshots with sample data.',
       faq: [
-        { q: 'Do we need to install anything?', a: 'No: r4-Insurance runs in the browser, on computers, tablets and smartphones.' },
+        { q: 'Do we need to install anything?', a: 'No: R4-Insurance runs in the browser, on computers, tablets and smartphones.' },
         { q: 'Can we work with several insurers and agencies?', a: 'Yes. Each policy is linked to its insurer and to the agency or sub-agency, and each agency can hold mandates with several insurers.' },
         { q: 'Does it connect to insurers’ systems?', a: 'Not yet: quote requests are sent by email from the system and replies are uploaded as PDFs.' },
         { q: 'Is the tablet signature an advanced electronic signature?', a: 'No: it is a handwritten signature collected in the operator’s presence. For insurers’ contracts, check that the method is accepted by the principal.' },
@@ -413,15 +413,15 @@ export default {
     },
     de: {
       slug: 'r4-insurance',
-      metaTitle: 'r4-Insurance – Verwaltungssoftware für Versicherungsagenturen und -vermittler',
+      metaTitle: 'R4-Insurance – Verwaltungssoftware für Versicherungsagenturen und -vermittler',
       metaDesc: 'Verwaltungssoftware für Versicherungsvermittler: Kunden, Policen nach Sparte, KI-Auslesen von Verträgen und Angeboten, Prämienraten, Zahlungen, Fristen, Schäden, Provisionen und Berichte.',
       tagline: 'Verwaltungssoftware für Versicherungsagenturen und -vermittler',
       lead: 'Kunden, Policen, Angebote, Prämienraten, Zahlungen, Fristen und Schäden in einer einzigen Software, mit KI-Auslesen der PDFs von Verträgen und Angeboten – gemacht für den Arbeitsalltag eines Vermittlers, der mit mehreren Versicherern und Agenturen zusammenarbeitet.',
-      heroAlt: 'Dashboard von r4-Insurance mit Stand der Prämienraten und Zahlungen des Tages',
+      heroAlt: 'Dashboard von R4-Insurance mit Stand der Prämienraten und Zahlungen des Tages',
       audience: {
         title: 'Für wen es ist',
         text: [
-          'r4-Insurance ist für Versicherungsvermittler und -agenturen gedacht, die einen Bestand von Privat- und Firmenkunden mit Policen verschiedener Sparten betreuen und dabei mit mehreren Versicherern, Agenturen und Unteragenturen arbeiten.',
+          'R4-Insurance ist für Versicherungsvermittler und -agenturen gedacht, die einen Bestand von Privat- und Firmenkunden mit Policen verschiedener Sparten betreuen und dabei mit mehreren Versicherern, Agenturen und Unteragenturen arbeiten.',
           'Jeder Kunde hat eine Akte mit Policen nach Sparte, Fahrzeugen, Dokumenten und Fristen. Sachbearbeiter arbeiten an den ihnen zugewiesenen Kunden, der Administrator hat den vollständigen Überblick. Es läuft im Browser, ohne Installation.'
         ]
       },
@@ -447,11 +447,11 @@ export default {
       devices: {
         title: 'Auch auf dem Smartphone',
         text: 'Menüs, Formulare und Tabellen passen sich an Computer, Tablet und Smartphone an: Raten, Fristen und Schäden sind auch außerhalb des Büros einsehbar.',
-        shotAlts: ['Dashboard von r4-Insurance auf dem Smartphone', 'Fristen auf dem Smartphone']
+        shotAlts: ['Dashboard von R4-Insurance auf dem Smartphone', 'Fristen auf dem Smartphone']
       },
       screenshotsNote: 'Demo-Screenshots mit Beispieldaten.',
       faq: [
-        { q: 'Muss man etwas installieren?', a: 'Nein: r4-Insurance läuft im Browser, auf Computer, Tablet und Smartphone.' },
+        { q: 'Muss man etwas installieren?', a: 'Nein: R4-Insurance läuft im Browser, auf Computer, Tablet und Smartphone.' },
         { q: 'Kann man mit mehreren Versicherern und Agenturen arbeiten?', a: 'Ja. Jede Police ist mit ihrem Versicherer und der Agentur oder Unteragentur verknüpft, und jede Agentur kann Mandate mehrerer Versicherer haben.' },
         { q: 'Ist es mit den Systemen der Versicherer verbunden?', a: 'Noch nicht: Angebotsanfragen gehen per E-Mail aus der Software, Antworten werden als PDF hochgeladen.' },
         { q: 'Ist die Unterschrift auf dem Tablet eine fortgeschrittene elektronische Signatur?', a: 'Nein: Es ist eine handschriftliche Unterschrift, die in Anwesenheit des Sachbearbeiters erfasst wird. Bei Verträgen der Versicherer ist zu prüfen, ob der Auftraggeber dieses Verfahren akzeptiert.' },
@@ -461,15 +461,15 @@ export default {
     },
     nl: {
       slug: 'r4-insurance',
-      metaTitle: 'r4-Insurance – Beheersoftware voor verzekeringskantoren en tussenpersonen',
+      metaTitle: 'R4-Insurance – Beheersoftware voor verzekeringskantoren en tussenpersonen',
       metaDesc: 'Beheersoftware voor verzekeringstussenpersonen: klanten, polissen per branche, AI-uitlezing van contracten en offertes, premietermijnen, betalingen, deadlines, schades, provisies en rapportages.',
       tagline: 'Beheersoftware voor verzekeringskantoren en tussenpersonen',
       lead: 'Klanten, polissen, offertes, premietermijnen, betalingen, deadlines en schades in één systeem, met AI-uitlezing van de pdf’s van contracten en offertes. Gemaakt voor het dagelijkse werk van een tussenpersoon die met meerdere verzekeraars en kantoren samenwerkt.',
-      heroAlt: 'Dashboard van r4-Insurance met de stand van de termijnen en de betalingen van vandaag',
+      heroAlt: 'Dashboard van R4-Insurance met de stand van de termijnen en de betalingen van vandaag',
       audience: {
         title: 'Voor wie',
         text: [
-          'r4-Insurance is bedoeld voor verzekeringstussenpersonen en -kantoren die een portefeuille van particuliere en zakelijke klanten met polissen in verschillende branches beheren, in samenwerking met meerdere verzekeraars, kantoren en subkantoren.',
+          'R4-Insurance is bedoeld voor verzekeringstussenpersonen en -kantoren die een portefeuille van particuliere en zakelijke klanten met polissen in verschillende branches beheren, in samenwerking met meerdere verzekeraars, kantoren en subkantoren.',
           'Elke klant heeft een dossier met polissen per branche, voertuigen, documenten en deadlines. Medewerkers werken aan de klanten die aan hen zijn toegewezen, de beheerder heeft het volledige overzicht. Het werkt in de browser, zonder installatie.'
         ]
       },
@@ -495,11 +495,11 @@ export default {
       devices: {
         title: 'Ook op de smartphone',
         text: 'Menu’s, formulieren en tabellen passen zich aan computer, tablet en smartphone aan: termijnen, deadlines en schades zijn ook buiten kantoor in te zien.',
-        shotAlts: ['Dashboard van r4-Insurance op een smartphone', 'Deadlines op een smartphone']
+        shotAlts: ['Dashboard van R4-Insurance op een smartphone', 'Deadlines op een smartphone']
       },
       screenshotsNote: 'Demoschermen met voorbeeldgegevens.',
       faq: [
-        { q: 'Moet er iets geïnstalleerd worden?', a: 'Nee: r4-Insurance werkt in de browser, op computer, tablet en smartphone.' },
+        { q: 'Moet er iets geïnstalleerd worden?', a: 'Nee: R4-Insurance werkt in de browser, op computer, tablet en smartphone.' },
         { q: 'Kunnen we met meerdere verzekeraars en kantoren werken?', a: 'Ja. Elke polis is gekoppeld aan zijn verzekeraar en aan het kantoor of subkantoor, en elk kantoor kan volmachten van meerdere verzekeraars hebben.' },
         { q: 'Is het gekoppeld aan de systemen van verzekeraars?', a: 'Nog niet: offerteaanvragen gaan per e-mail vanuit het systeem en antwoorden worden als pdf geüpload.' },
         { q: 'Is de handtekening op de tablet een geavanceerde elektronische handtekening?', a: 'Nee: het is een handgeschreven handtekening die in aanwezigheid van de medewerker wordt vastgelegd. Bij contracten van verzekeraars moet worden nagegaan of de volmachtgever deze werkwijze accepteert.' },

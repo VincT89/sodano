@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLang } from '../i18n/LanguageContext.jsx';
 import LanguageSwitcher from './LanguageSwitcher.jsx';
-import { MEDIA } from '../config/media.js';
+import { MEDIA, PILLARS } from '../config/media.js';
 import { Link, useRouter } from '../router/Router.jsx';
 import { pathFor } from '../router/routes.js';
 import MegaMenu from './MegaMenu.jsx';
@@ -15,9 +15,8 @@ export default function Header() {
   const contact = (route.page === 'service' ? route.path : home) + '#contact';
   const [scrolled, setScrolled] = useState(false);
   const [menu, setMenu] = useState(false);
-  const [mega, setMega] = useState(false);
+  const [mega, setMega] = useState(null); // categoria con il sottomenu aperto: 'dev', 'sys' o null
   const megaTimer = useRef(null);
-  const megaBtn = useRef(null);
   const barRef = useRef(null);
 
   useEffect(() => {
@@ -31,17 +30,17 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // sottomenu Servizi: si apre al passaggio del mouse (con un attimo di tolleranza) o al clic
-  const hover = (open) => {
+  // sottomenu delle categorie: si apre al passaggio del mouse (con un attimo di tolleranza) o al clic
+  const hover = (area) => {
     if (!window.matchMedia('(hover:hover) and (min-width:1001px)').matches) return;
     clearTimeout(megaTimer.current);
-    megaTimer.current = setTimeout(() => setMega(open), open ? 60 : 180);
+    megaTimer.current = setTimeout(() => setMega(area), area ? 60 : 180);
   };
-  useEffect(() => { setMega(false); }, [route.path]);
+  useEffect(() => { setMega(null); }, [route.path]);
   useEffect(() => {
     if (!mega) return;
-    const onKey = (e) => { if (e.key === 'Escape') { setMega(false); megaBtn.current?.focus(); } };
-    const onDown = (e) => { if (!e.target.closest('.mega-wrap')) setMega(false); };
+    const onKey = (e) => { if (e.key === 'Escape') { document.querySelector(`[aria-controls="mega-${mega}"]`)?.focus(); setMega(null); } };
+    const onDown = (e) => { if (!e.target.closest('.mega-wrap')) setMega(null); };
     window.addEventListener('keydown', onKey);
     document.addEventListener('pointerdown', onDown);
     return () => { window.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onDown); };
@@ -61,14 +60,16 @@ export default function Header() {
         <img src={MEDIA.logo} alt="" width="36" height="38" />
         <span>Sodano<em> Consulting</em></span>
       </Link>
-      <nav className="nav" id="site-nav" aria-label="Menu" onClick={(e) => { if (e.target.closest('a')) { setMenu(false); setMega(false); } }}>
-        <Link to={pathFor('company', lang)}>{t.navAbout}</Link>
-        <div className={'mega-wrap' + (mega ? ' open' : '')} onMouseEnter={() => hover(true)} onMouseLeave={() => hover(false)}>
-          <button type="button" ref={megaBtn} className="mega-btn" aria-expanded={mega} aria-controls="mega" onClick={() => setMega((m) => !m)}>
-            {t.navServices}<span className="mega-chev" aria-hidden="true" />
-          </button>
-          <MegaMenu open={mega} />
-        </div>
+      <nav className="nav" id="site-nav" aria-label="Menu" onClick={(e) => { if (e.target.closest('a')) { setMenu(false); setMega(null); } }}>
+        <Link to={pathFor('company', lang)}>About</Link>
+        {['dev', 'sys', 'sol'].map((a) => (
+          <div key={a} className={'mega-wrap' + (mega === a ? ' open' : '')} onMouseEnter={() => hover(a)} onMouseLeave={() => hover(null)}>
+            <button type="button" className="mega-btn" aria-expanded={mega === a} aria-controls={'mega-' + a} onClick={() => setMega((m) => (m === a ? null : a))}>
+              {PILLARS[a].title}<span className="mega-chev" aria-hidden="true" />
+            </button>
+            <MegaMenu open={mega === a} area={a} />
+          </div>
+        ))}
         <Link to={pathFor('careers', lang)}>{CAREERS_TEXT[lang].cta}</Link>
         <Link className="btn btn-primary nav-cta" to={contact}>{t.cta1}</Link>
       </nav>

@@ -1,19 +1,27 @@
 import { useRef, useState } from 'react';
+import { prefersReducedMotion } from '../hooks/useReveal.js';
 import { useLang } from '../i18n/LanguageContext.jsx';
 import { Link } from '../router/Router.jsx';
 import { pathFor } from '../router/routes.js';
-import { CAREERS_TEXT, CV_MAX_MB, CV_TYPES } from '../content/careers.js';
+import { CAREERS_TEXT, CV_MAX_MB, CV_TYPES, JOBS } from '../content/careers.js';
 import Reveal from '../components/Reveal.jsx';
 import Split from '../components/Split.jsx';
 
 /* Candidature spontanee: il modulo invia dati e CV a public/careers.php, che li manda per email */
-const EMPTY = { name: '', email: '', phone: '', area: '', message: '', consent: false, website: '' };
+const EMPTY = { role: '', name: '', email: '', phone: '', area: '', message: '', consent: false, website: '' };
 const AREAS = ['dev', 'sys', 'sales', 'marketing', 'admin', 'other'];
 const EXT = CV_TYPES.split(',');
 
 export default function CareersPage() {
   const { t, lang } = useLang();
   const c = CAREERS_TEXT[lang];
+  const jobName = (j) => `${c.jobs[j.kind].t} · ${c.places[j.place]}`;
+  // "Candidati" su una posizione: la sceglie nel modulo e porta al modulo
+  const applyTo = (id) => {
+    setData((d) => ({ ...d, role: id }));
+    document.getElementById('candidatura')?.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(() => formRef.current?.querySelector('[name="name"]')?.focus({ preventScroll: true }), 500);
+  };
   const [data, setData] = useState(EMPTY);
   const [file, setFile] = useState(null);
   const [errors, setErrors] = useState({});
@@ -56,7 +64,8 @@ export default function CareersPage() {
     }
     setStatus('sending');
     const body = new FormData();
-    for (const [k, v] of Object.entries(data)) body.append(k, k === 'area' ? (v ? c.areas[v] : '') : v);
+    const job = JOBS.find((j) => j.id === data.role);
+    for (const [k, v] of Object.entries(data)) body.append(k, k === 'area' ? (v ? c.areas[v] : '') : k === 'role' ? (job ? jobName(job) : c.spontaneous) : v);
     body.append('lang', lang);
     body.append('elapsed', String(Date.now() - startedAt.current));
     body.append('cv', file);
@@ -84,13 +93,52 @@ export default function CareersPage() {
 
   return (
     <main className="company careers">
-      <section className="section company-head">
+      <section className="section company-head careers-head">
         <div className="wrap">
           <Link className="back page-back" to={pathFor('company', lang)}>← {t.navAbout}</Link>
+          <Reveal>
+            <h1 aria-label={c.title}><Split text={c.title} /></h1>
+            <p className="lead">{c.lead}</p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="r4-sec jobs" aria-labelledby="jobs-title">
+        <div className="wrap">
+          <h2 id="jobs-title">{c.jobsTitle}</h2>
+          {['sales', 'tech'].map((g) => (
+            <div className="jobs-group" key={g}>
+              <h3>{c.groups[g]}</h3>
+              <ul>
+                {JOBS.filter((j) => j.group === g).map((j) => {
+                  const x = c.jobs[j.kind];
+                  return (
+                    <li key={j.id}>
+                      <details className="job">
+                        <summary><span className="job-t">{x.t}</span><span className="job-p">{c.places[j.place]}</span></summary>
+                        <div className="job-body">
+                          <p>{x.d}</p>
+                          <div className="job-cols">
+                            <div><h4>{c.doTitle}</h4><ul>{x.do.map((v) => <li key={v}>{v}</li>)}</ul></div>
+                            <div><h4>{c.wantTitle}</h4><ul>{[...x.want, ...(j.extra ? [c.jobs[j.extra].lang] : [])].map((v) => <li key={v}>{v}</li>)}</ul></div>
+                          </div>
+                          <button type="button" className="btn btn-primary" onClick={() => applyTo(j.id)}>{c.apply}</button>
+                        </div>
+                      </details>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="section careers-form" id="candidatura">
+        <div className="wrap">
           <div className="grid-2">
             <Reveal>
-              <h1 aria-label={c.title}><Split text={c.title} /></h1>
-              <p className="lead">{c.lead}</p>
+              <h2>{c.formTitle}</h2>
               <p className="muted">{c.body}</p>
             </Reveal>
 
@@ -103,6 +151,13 @@ export default function CareersPage() {
                 </div>
               ) : (
                 <form ref={formRef} className="form" onSubmit={submit} noValidate>
+                  <label>
+                    <span>{c.role}</span>
+                    <select name="role" value={data.role} onChange={set('role')}>
+                      <option value="">{c.spontaneous}</option>
+                      {JOBS.map((j) => <option key={j.id} value={j.id}>{jobName(j)}</option>)}
+                    </select>
+                  </label>
                   {field('name', t.fName + ' *', { type: 'text', autoComplete: 'name' })}
                   <div className="row">
                     {field('email', 'Email *', { type: 'email', autoComplete: 'email', inputMode: 'email' })}

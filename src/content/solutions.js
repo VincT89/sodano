@@ -2,8 +2,8 @@
    - draft: true = bozza: visibile solo in sviluppo (npm run dev), esclusa dal sito pubblicato, dal menu e dalla sitemap
    - preview: true = pubblicata ma non indicizzata (noindex, fuori dalla sitemap)
    - i testi tra [[ ]] sono segnaposto da sostituire
-   Contenuti di r4-Parking dalla scheda funzionalità fornita da Sodano (novembre 2026);
-   r4-Agency e r4-Insurance dalla documentazione dei rispettivi progetti (dicembre 2026). */
+   Contenuti di R4-Parking dalla scheda funzionalità fornita da Sodano (novembre 2026);
+   R4-Agency e R4-Insurance dalla documentazione dei rispettivi progetti (dicembre 2026). */
 
 import TEXTS from './i18n/solutions.i18n.js';
 
@@ -18,15 +18,15 @@ export const SOLUTIONS = [
     content: {
       it: {
         slug: 'r4-parking',
-        name: 'r4-Parking',
-        metaTitle: 'r4-Parking – Gestionale in cloud per parcheggi, garage e navette aeroportuali',
+        name: 'R4-Parking',
+        metaTitle: 'R4-Parking – Gestionale in cloud per parcheggi, garage e navette aeroportuali',
         metaDesc: 'Gestionale SaaS in cloud per parcheggi aeroportuali, garage e navette: prenotazioni, disponibilità, clienti, abbonamenti, piano navette, canali di vendita e fatturazione elettronica.',
         tagline: 'Gestionale in cloud per parcheggi, garage e navette aeroportuali',
         lead: 'Prenotazioni, disponibilità, clienti, ingressi e uscite, abbonamenti, navette, pagamenti e documenti riuniti in un unico gestionale in cloud, pensato per il lavoro quotidiano di chi gestisce un parcheggio.',
         audience: {
           title: 'Per chi è',
           text: [
-            'r4-Parking è pensato per parcheggi e garage, in particolare per chi offre parcheggio e navetta verso l’aeroporto. Il personale lavora sul parcheggio selezionato: consulta il programma della giornata, aggiorna le pratiche e segue lo stato dei servizi.',
+            'R4-Parking è pensato per parcheggi e garage, in particolare per chi offre parcheggio e navetta verso l’aeroporto. Il personale lavora sul parcheggio selezionato: consulta il programma della giornata, aggiorna le pratiche e segue lo stato dei servizi.',
             'Una gestione può comprendere più parcheggi, con utenti e anagrafiche condivisi, oppure strutture separate con accessi dedicati: chi lavora su più strutture passa dall’una all’altra con un selettore. È un software SaaS: gira in cloud e si usa dal browser, senza installare nulla.'
           ]
         },
@@ -77,7 +77,7 @@ export const SOLUTIONS = [
         integrations: {
           title: 'Canali e integrazioni',
           text: [
-            'r4-Parking si collega ai principali portali di prenotazione dei parcheggi aeroportuali: le prenotazioni vengono importate in automatico, associate alle categorie del parcheggio e restano allineate con le sincronizzazioni programmate. Le correzioni fatte a mano dal personale vengono conservate.',
+            'R4-Parking si collega ai principali portali di prenotazione dei parcheggi aeroportuali: le prenotazioni vengono importate in automatico, associate alle categorie del parcheggio e restano allineate con le sincronizzazioni programmate. Le correzioni fatte a mano dal personale vengono conservate.',
             'Pagamenti online, fatturazione elettronica e messaggi WhatsApp si attivano in base ai servizi scelti da ciascun parcheggio.'
           ],
           groups: [
@@ -98,14 +98,14 @@ export const SOLUTIONS = [
           title: 'Anche da smartphone',
           text: 'Menu, moduli e tabelle si adattano a computer, tablet e smartphone: il personale consulta il programma e aggiorna le pratiche ovunque si trovi. L’interfaccia è disponibile in italiano, inglese e olandese.',
           shots: [
-            { src: R4 + 'dashboard-mobile.webp', w: 585, h: 1266, alt: 'Dashboard di r4-Parking da smartphone' },
+            { src: R4 + 'dashboard-mobile.webp', w: 585, h: 1266, alt: 'Dashboard di R4-Parking da smartphone' },
             { src: R4 + 'prenotazioni-mobile.webp', w: 585, h: 1266, alt: 'Prenotazioni da smartphone' }
           ]
         },
-        hero: { src: R4 + 'dashboard-desktop.webp', w: 1800, h: 1125, alt: 'Dashboard di r4-Parking con occupazione, movimenti del giorno e canali di prenotazione' },
+        hero: { src: R4 + 'dashboard-desktop.webp', w: 1800, h: 1125, alt: 'Dashboard di R4-Parking con occupazione, movimenti del giorno e canali di prenotazione' },
         screenshotsNote: 'Schermate dimostrative con dati di esempio.',
         faq: [
-          { q: 'Bisogna installare qualcosa?', a: 'No: r4-Parking si usa dal browser, su computer, tablet e smartphone.' },
+          { q: 'Bisogna installare qualcosa?', a: 'No: R4-Parking si usa dal browser, su computer, tablet e smartphone.' },
           { q: 'Si possono gestire più parcheggi?', a: 'Sì. Una gestione può comprendere più parcheggi con utenti e anagrafiche condivisi; chi ha accesso a più strutture passa dall’una all’altra con un selettore.' },
           { q: 'Si collega ai portali di prenotazione?', a: 'Sì, con Parkos e ParkingMyCar. Le prenotazioni vengono importate e sincronizzate in automatico; l’attivazione dipende dall’abilitazione presso ciascun portale.' },
           { q: 'I clienti possono prenotare dal nostro sito?', a: 'Sì: ogni parcheggio ha un modulo di prenotazione pubblico con verifica della disponibilità e prezzo prima della conferma, e può accettare pagamenti online o in struttura.' },
@@ -120,15 +120,15 @@ export const SOLUTIONS = [
     content: {
       it: {
         slug: 'r4-agency',
-        name: 'r4-Agency',
-        metaTitle: 'r4-Agency – Gestionale per agenzie di comunicazione e marketing',
-        metaDesc: 'Gestionale per agenzie di comunicazione: clienti, progetti, task, ticket, calendario, campagne social con contenuti generati dall’AI, piano editoriale, offerte, fatture e hosting.',
+        name: 'R4-Agency',
+        metaTitle: 'R4-Agency – Gestionale per agenzie di comunicazione e marketing',
+        metaDesc: 'Gestionale per agenzie di comunicazione: clienti, progetti, task, ticket, calendario, campagne social con contenuti generati dall’IA, piano editoriale, offerte, fatture e hosting.',
         tagline: 'Gestionale per agenzie di comunicazione e marketing',
-        lead: 'Clienti, progetti, task, ticket, calendario, campagne social, offerte e fatture riuniti in un unico gestionale, con un assistente AI che prepara testi e immagini dei contenuti social. Pensato per coordinare il lavoro quotidiano di un’agenzia e del suo team.',
+        lead: 'Clienti, progetti, task, ticket, calendario, campagne social, offerte e fatture riuniti in un unico gestionale, con un assistente IA che prepara testi e immagini dei contenuti social. Pensato per coordinare il lavoro quotidiano di un’agenzia e del suo team.',
         audience: {
           title: 'Per chi è',
           text: [
-            'r4-Agency è pensato per agenzie di comunicazione, marketing e sviluppo web che seguono più clienti e progetti insieme. Amministrazione, marketing, sviluppatori, grafici e fotografi lavorano nello stesso ambiente, ciascuno sui progetti a cui è assegnato.',
+            'R4-Agency è pensato per agenzie di comunicazione, marketing e sviluppo web che seguono più clienti e progetti insieme. Amministrazione, marketing, sviluppatori, grafici e fotografi lavorano nello stesso ambiente, ciascuno sui progetti a cui è assegnato.',
             'Ogni ruolo vede ciò che gli serve: l’amministrazione segue fatture, pagamenti e spese, il marketing campagne e contenuti, il team tecnico task, ticket e hosting. Si usa dal browser, senza installare nulla.'
           ]
         },
@@ -150,7 +150,7 @@ export const SOLUTIONS = [
           },
           {
             title: 'Campagne e contenuti social',
-            text: 'Ogni campagna raccoglie periodo, post, storie e reel con versioni, media, commenti e stato. Sody, l’assistente AI del gestionale, genera testo e immagine del contenuto a partire dal briefing, dal logo e dalla descrizione dell’attività del cliente; si può rigenerare tutto, solo il testo o solo l’immagine, e ogni versione resta nello storico. Il cliente rivede e approva il singolo contenuto da un collegamento riservato, senza accedere al gestionale.',
+            text: 'Ogni campagna raccoglie periodo, post, storie e reel con versioni, media, commenti e stato. Sody, l’assistente IA del gestionale, genera testo e immagine del contenuto a partire dal briefing, dal logo e dalla descrizione dell’attività del cliente; si può rigenerare tutto, solo il testo o solo l’immagine, e ogni versione resta nello storico. Il cliente rivede e approva il singolo contenuto da un collegamento riservato, senza accedere al gestionale.',
             shot: { src: RA + 'campagna-desktop.webp', w: 1800, h: 1125, alt: 'Campagna con i contenuti in programma e il loro stato' }
           },
           {
@@ -186,7 +186,7 @@ export const SOLUTIONS = [
         integrations: {
           title: 'Integrazioni',
           text: [
-            'r4-Agency può creare le cartelle foto e video di ogni cliente su Nextcloud. La generazione dei contenuti di Sody e l’assistente in chat passano da flussi n8n; la revisione dei testi delle offerte usa OpenAI.',
+            'R4-Agency può creare le cartelle foto e video di ogni cliente su Nextcloud. La generazione dei contenuti di Sody e l’assistente in chat passano da flussi n8n; la revisione dei testi delle offerte usa OpenAI.',
             'Sono predisposte la pubblicazione su Facebook, Instagram e TikTok e la trasmissione delle fatture elettroniche tramite Aruba: l’attivazione richiede le credenziali e il collaudo con ciascun servizio.'
           ],
           groups: [
@@ -201,18 +201,18 @@ export const SOLUTIONS = [
           title: 'Anche da smartphone',
           text: 'Menu, moduli e tabelle si adattano a computer, tablet e smartphone: il team consulta task, ticket e scadenze anche fuori ufficio.',
           shots: [
-            { src: RA + 'dashboard-mobile.webp', w: 585, h: 1266, alt: 'Dashboard di r4-Agency da smartphone' },
+            { src: RA + 'dashboard-mobile.webp', w: 585, h: 1266, alt: 'Dashboard di R4-Agency da smartphone' },
             { src: RA + 'task-mobile.webp', w: 585, h: 1266, alt: 'Task da smartphone' }
           ]
         },
-        hero: { src: RA + 'dashboard-desktop.webp', w: 1800, h: 1125, alt: 'Dashboard di r4-Agency con andamento finanziario e operativo' },
+        hero: { src: RA + 'dashboard-desktop.webp', w: 1800, h: 1125, alt: 'Dashboard di R4-Agency con andamento finanziario e operativo' },
         screenshotsNote: 'Schermate dimostrative con dati di esempio.',
         faq: [
-          { q: 'Bisogna installare qualcosa?', a: 'No: r4-Agency si usa dal browser, su computer, tablet e smartphone.' },
+          { q: 'Bisogna installare qualcosa?', a: 'No: R4-Agency si usa dal browser, su computer, tablet e smartphone.' },
           { q: 'I clienti accedono al gestionale?', a: 'No. Il cliente riceve solo il collegamento per rivedere il singolo contenuto social; il resto del lavoro resta interno all’agenzia.' },
           { q: 'Ogni persona vede tutto?', a: 'No. Ogni ruolo ha i suoi permessi e chi lavora per progetto vede solo i progetti a cui è assegnato.' },
           { q: 'Gestisce la fattura elettronica?', a: 'Prepara l’XML della fattura elettronica ordinaria e ne segue gli esiti. La trasmissione tramite Aruba richiede un account abilitato e il collaudo con il servizio.' },
-          { q: 'L’AI pubblica da sola?', a: 'No. Sody prepara testo e immagine, ma ogni contenuto passa dalla revisione del marketing e dall’approvazione del cliente. Anche le proposte sui testi delle offerte si applicano solo se le accetti.' },
+          { q: 'L’IA pubblica da sola?', a: 'No. Sody prepara testo e immagine, ma ogni contenuto passa dalla revisione del marketing e dall’approvazione del cliente. Anche le proposte sui testi delle offerte si applicano solo se le accetti.' },
           { q: 'Accetta pagamenti online?', a: 'No: pagamenti e incassi vengono registrati nel gestionale, senza pagamento online.' }
         ]
       }
@@ -224,27 +224,27 @@ export const SOLUTIONS = [
     content: {
       it: {
         slug: 'r4-insurance',
-        name: 'r4-Insurance',
-        metaTitle: 'r4-Insurance – Gestionale per agenzie e intermediari assicurativi',
-        metaDesc: 'Gestionale per intermediari assicurativi: clienti, polizze per ramo, lettura AI di contratti e preventivi, titoli, incassi, scadenze, sinistri, provvigioni e report.',
+        name: 'R4-Insurance',
+        metaTitle: 'R4-Insurance – Gestionale per agenzie e intermediari assicurativi',
+        metaDesc: 'Gestionale per intermediari assicurativi: clienti, polizze per ramo, lettura IA di contratti e preventivi, titoli, incassi, scadenze, sinistri, provvigioni e report.',
         tagline: 'Gestionale per agenzie e intermediari assicurativi',
-        lead: 'Clienti, polizze, preventivi, titoli, incassi, scadenze e sinistri riuniti in un unico gestionale, con la lettura AI dei PDF di contratti e preventivi. Pensato per il lavoro quotidiano di un intermediario che collabora con più compagnie e agenzie.',
+        lead: 'Clienti, polizze, preventivi, titoli, incassi, scadenze e sinistri riuniti in un unico gestionale, con la lettura IA dei PDF di contratti e preventivi. Pensato per il lavoro quotidiano di un intermediario che collabora con più compagnie e agenzie.',
         audience: {
           title: 'Per chi è',
           text: [
-            'r4-Insurance è pensato per intermediari e agenzie assicurative che gestiscono un portafoglio di clienti privati e aziende con polizze di rami diversi, appoggiandosi a più compagnie, agenzie e subagenzie.',
+            'R4-Insurance è pensato per intermediari e agenzie assicurative che gestiscono un portafoglio di clienti privati e aziende con polizze di rami diversi, appoggiandosi a più compagnie, agenzie e subagenzie.',
             'Ogni cliente ha la sua scheda con polizze divise per ramo, veicoli, documenti e scadenze. Gli operatori lavorano sui clienti a loro assegnati, l’amministratore ha la visione completa. Si usa dal browser, senza installare nulla.'
           ]
         },
         tour: [
           {
             title: 'Polizze e portafoglio',
-            text: 'Ogni polizza riunisce contraente, ramo e sottoramo, compagnia e agenzia, prodotto, decorrenza, scadenza, premio e frazionamento. L’elenco si filtra per stato, in vigore, in scadenza o da completare, e si esporta in Excel o PDF. Dal PDF del contratto, la lettura con AI propone numero, date, premio, frazionamento e dati del contraente, ciascuno con la pagina e il passaggio da cui è stato ricavato: l’operatore li controlla prima di confermare.',
+            text: 'Ogni polizza riunisce contraente, ramo e sottoramo, compagnia e agenzia, prodotto, decorrenza, scadenza, premio e frazionamento. L’elenco si filtra per stato, in vigore, in scadenza o da completare, e si esporta in Excel o PDF. Dal PDF del contratto, la lettura con IA propone numero, date, premio, frazionamento e dati del contraente, ciascuno con la pagina e il passaggio da cui è stato ricavato: l’operatore li controlla prima di confermare.',
             shot: { src: RI + 'polizze-desktop.webp', w: 1800, h: 1125, alt: 'Elenco delle polizze con scadenza e importi da incassare' }
           },
           {
             title: 'Preventivi e confronto delle offerte',
-            text: 'Le richieste di preventivo partono dal gestionale verso le compagnie, con testo e PDF allegati. La lettura con AI dei PDF ricevuti estrae premio, garanzie, massimali, franchigie e scoperti, e l’operatore verifica ogni dato prima del confronto. Il preventivo approvato dal cliente diventa polizza, portando con sé dati e documenti.',
+            text: 'Le richieste di preventivo partono dal gestionale verso le compagnie, con testo e PDF allegati. La lettura con IA dei PDF ricevuti estrae premio, garanzie, massimali, franchigie e scoperti, e l’operatore verifica ogni dato prima del confronto. Il preventivo approvato dal cliente diventa polizza, portando con sé dati e documenti.',
             shot: { src: RI + 'preventivi-desktop.webp', w: 1800, h: 1125, alt: 'Offerte ricevute dalle compagnie per ciascuna pratica' }
           },
           {
@@ -279,7 +279,7 @@ export const SOLUTIONS = [
           { t: 'Clienti e veicoli', d: 'Persone e aziende con contatti, referenti, identificativi, veicoli e targhe, con segnalazione dei duplicati.' },
           { t: 'Compagnie e agenzie', d: 'Compagnie, agenzie e subagenzie con i rispettivi mandati e le condizioni di provvigione per ramo e sottoramo.' },
           { t: 'Documenti dei clienti', d: 'Documenti di identità e allegati riservati: il riconoscimento del testo, eseguito nel browser, propone la data di scadenza, che l’operatore conferma; avvisi sui documenti scaduti.' },
-          { t: 'AI e consumi', d: 'L’amministratore attiva la lettura AI, sceglie il modello e fissa un limite di spesa mensile; ogni lettura è registrata con il suo costo. I PDF vengono inviati solo quando l’operatore avvia la lettura.' },
+          { t: 'IA e consumi', d: 'L’amministratore attiva la lettura IA, sceglie il modello e fissa un limite di spesa mensile; ogni lettura è registrata con il suo costo. I PDF vengono inviati solo quando l’operatore avvia la lettura.' },
           { t: 'Moduli e firme', d: 'Modelli approvati compilati con i dati registrati, raccolta delle copie firmate e firma grafica sul tablet in presenza dell’operatore.' },
           { t: 'Comunicazioni alle agenzie', d: 'Polizze, variazioni e incassi da comunicare raccolti per agenzia, con l’email preparata dal gestionale.' },
           { t: 'Registro attività', d: 'Accessi e operazioni registrati per l’amministratore; descrizioni e documenti sensibili conservati cifrati.' }
@@ -288,18 +288,18 @@ export const SOLUTIONS = [
           title: 'Anche da smartphone',
           text: 'Menu, moduli e tabelle si adattano a computer, tablet e smartphone: titoli, scadenze e sinistri sono consultabili anche fuori dall’ufficio.',
           shots: [
-            { src: RI + 'dashboard-mobile.webp', w: 585, h: 1266, alt: 'Dashboard di r4-Insurance da smartphone' },
+            { src: RI + 'dashboard-mobile.webp', w: 585, h: 1266, alt: 'Dashboard di R4-Insurance da smartphone' },
             { src: RI + 'scadenze-mobile.webp', w: 585, h: 1266, alt: 'Scadenze da smartphone' }
           ]
         },
-        hero: { src: RI + 'dashboard-desktop.webp', w: 1800, h: 1125, alt: 'Dashboard di r4-Insurance con situazione dei titoli e incassi del giorno' },
+        hero: { src: RI + 'dashboard-desktop.webp', w: 1800, h: 1125, alt: 'Dashboard di R4-Insurance con situazione dei titoli e incassi del giorno' },
         screenshotsNote: 'Schermate dimostrative con dati di esempio.',
         faq: [
-          { q: 'Bisogna installare qualcosa?', a: 'No: r4-Insurance si usa dal browser, su computer, tablet e smartphone.' },
+          { q: 'Bisogna installare qualcosa?', a: 'No: R4-Insurance si usa dal browser, su computer, tablet e smartphone.' },
           { q: 'Si può lavorare con più compagnie e agenzie?', a: 'Sì. Ogni polizza è collegata alla sua compagnia e all’agenzia o subagenzia, e ogni agenzia può avere mandati con più compagnie.' },
           { q: 'Si collega ai sistemi delle compagnie?', a: 'Non ancora: le richieste di preventivo partono via email dal gestionale e le risposte si caricano come PDF.' },
           { q: 'La firma sul tablet è una firma elettronica avanzata?', a: 'No: è una firma grafica raccolta in presenza dell’operatore. Per i contratti delle compagnie va verificato che la modalità sia accettata dalla mandante.' },
-          { q: 'L’AI inserisce i dati da sola?', a: 'No. La lettura AI propone i dati indicando dove li ha trovati nel documento; nulla viene salvato finché l’operatore non controlla e conferma. Senza AI, contratti e preventivi si compilano a mano.' },
+          { q: 'L’IA inserisce i dati da sola?', a: 'No. La lettura IA propone i dati indicando dove li ha trovati nel documento; nulla viene salvato finché l’operatore non controlla e conferma. Senza IA, contratti e preventivi si compilano a mano.' },
           { q: 'Gli operatori vedono tutti i clienti?', a: 'No: ogni operatore lavora sui clienti a lui assegnati; l’amministratore ha la visione completa.' }
         ]
       }

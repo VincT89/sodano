@@ -11,6 +11,8 @@ import Ph from './Ph.jsx';
 
 const SHOW_UNCONFIRMED = import.meta.env.DEV;
 const DEFAULT_ORDER = ['intro', 'sig', 'includes', 'tech', 'approach', 'faq'];
+// nomi dei marchi mostrati sotto la testata (i file sono in public/assets/logos)
+const LOGO_NAMES = { php: 'PHP', nodedotjs: 'Node.js', laravel: 'Laravel', composer: 'Composer', git: 'Git', mysql: 'MySQL', mariadb: 'MariaDB', postgresql: 'PostgreSQL', n8n: 'n8n', dell: 'Dell', hp: 'HP', nvidia: 'NVIDIA', intel: 'Intel', amd: 'AMD', samsung: 'Samsung', windows: 'Windows', linux: 'Linux', ubuntu: 'Ubuntu', debian: 'Debian', sqlserver: 'SQL Server', apache: 'Apache', nginx: 'NGINX' };
 
 /* Pagina di un singolo servizio. Ogni pagina ha la sua immagine, il suo tipo di apertura
    (layout.hero), il suo modo di mostrare l'elenco (layout.includes), una sezione su misura (sig)
@@ -128,10 +130,24 @@ export default function ServicePage({ id }) {
         </section>
       )}
 
+      {s.logos && (
+        <section className="svc-logos" aria-label={t.sTech}>
+          <ul className="wrap">
+            {s.logos.map((l) => (
+              <li key={l}><img src={`/assets/logos/${l}.svg`} alt="" width="40" height="40" loading="lazy" decoding="async" /><span>{LOGO_NAMES[l]}</span></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="section svc-body">
         <div className="wrap svc-cols">
           {finalOrder.map((k) => sections[k] || null)}
         </div>
+      </section>
+
+      <section className="svc-custom">
+        <div className="wrap"><p>{t.sCustom}</p></div>
       </section>
 
       {related.length > 0 && (

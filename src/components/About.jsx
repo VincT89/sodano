@@ -5,6 +5,8 @@ import { prefersReducedMotion } from '../hooks/useReveal.js';
 import Reveal from './Reveal.jsx';
 import Split from './Split.jsx';
 import { CLIENTS } from '../content/clients.js';
+
+const BELT = CLIENTS.filter((c) => !c.top);
 import { COMPANY_TEXT } from '../content/company.js';
 import { Link } from '../router/Router.jsx';
 import { pathFor } from '../router/routes.js';
@@ -59,9 +61,14 @@ export default function About() {
       <div className="clients" aria-label={t.clientsLabel} role="group">
         <ul className="sr-only">{CLIENTS.map((c) => <li key={c.name}>{c.name}</li>)}</ul>
         {/* un solo nastro con tutti i clienti, ripetuto due volte per un giro continuo: sullo schermo ogni logo compare una volta */}
+        <ul className="clients-top wrap" aria-hidden="true">
+          {CLIENTS.filter((c) => c.top).map((c) => (
+            <li key={c.name}><img src={c.src} alt="" width={c.w} height={c.h} style={{ '--h': c.size + 'px' }} decoding="async" /></li>
+          ))}
+        </ul>
         <div className="belt" aria-hidden="true">
           <div className="belt-track">
-            {[...CLIENTS, ...CLIENTS].map((c, i) => (
+            {[...BELT, ...BELT].map((c, i) => (
               <div className="belt-cell" key={i}>
                 <img src={c.src} alt="" width={c.w} height={c.h} style={{ '--h': c.size + 'px' }} decoding="async" />
                 {c.caption && <span>{c.caption}</span>}

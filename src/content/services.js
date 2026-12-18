@@ -14,6 +14,7 @@ import nl from './i18n/services.nl.js';
 export const SERVICES = [
   {
     id: 'hosting',
+    logos: ['php', 'nodedotjs', 'laravel', 'composer', 'git', 'mysql', 'mariadb', 'postgresql', 'n8n'],
     pillar: 'sys',
     item: 1,
     image: '/assets/services/hosting.webp',
@@ -229,7 +230,7 @@ export const SERVICES = [
             "Obiettivo del mese"
           ]
         },
-        title: 'Business intelligence e AI',
+        title: 'Business intelligence e IA',
         metaTitle: 'Business intelligence e intelligenza artificiale per aziende | Sodano Consulting',
         metaDesc: 'Cruscotti, report e strumenti di intelligenza artificiale costruiti sui dati della tua azienda, per decidere con numeri aggiornati e automatizzare il lavoro ripetitivo.',
         lead: 'Trasformiamo i dati che la tua azienda raccoglie già in cruscotti chiari e strumenti di intelligenza artificiale che fanno risparmiare tempo.',
@@ -240,7 +241,7 @@ export const SERVICES = [
         includes: [
           { t: 'Raccolta e pulizia dei dati', d: 'Uniamo le fonti, sistemiamo i dati incompleti o duplicati e li rendiamo confrontabili.' },
           { t: 'Cruscotti e report', d: 'Gli indicatori che contano per te, aggiornati in automatico e consultabili dal browser.' },
-          { t: 'Assistenti basati sull’AI', d: 'Strumenti che rispondono a domande sui tuoi documenti o supportano clienti e colleghi.' },
+          { t: 'Assistenti basati sull’IA', d: 'Strumenti che rispondono a domande sui tuoi documenti o supportano clienti e colleghi.' },
           { t: 'Automazione di attività ripetitive', d: 'Lettura e smistamento di documenti, estrazione di dati, prime risposte.' },
           { t: 'Uso responsabile dei dati', d: 'Attenzione a privacy, riservatezza e a dove vengono elaborati i dati aziendali.' }
         ],
@@ -251,7 +252,7 @@ export const SERVICES = [
         faq: [
           { q: 'Servono tanti dati per iniziare?', a: 'No. Spesso basta mettere in ordine quelli che hai già. Il primo passo è capire quali sono e quanto sono affidabili.' },
           { q: 'I dati aziendali restano riservati?', a: 'È uno dei punti che definiamo all’inizio: quali dati usare, dove vengono elaborati e chi può accedervi, nel rispetto del GDPR.' },
-          { q: 'L’AI sostituisce il lavoro delle persone?', a: 'Nei progetti che proponiamo serve soprattutto a togliere attività ripetitive, lasciando alle persone le decisioni e i casi particolari.' }
+          { q: 'L’IA sostituisce il lavoro delle persone?', a: 'Nei progetti che proponiamo serve soprattutto a togliere attività ripetitive, lasciando alle persone le decisioni e i casi particolari.' }
         ]
       }
     }
@@ -313,6 +314,7 @@ export const SERVICES = [
   },
   {
     id: 'infra',
+    logos: ['windows', 'linux', 'ubuntu', 'debian', 'mysql', 'sqlserver', 'apache', 'nginx'],
     pillar: 'sys',
     item: 0,
     image: '/assets/services/infra.webp',
@@ -534,6 +536,7 @@ export const SERVICES = [
   },
   {
     id: 'hardware',
+    logos: ['dell', 'hp', 'nvidia', 'intel', 'amd', 'samsung'],
     pillar: 'sys',
     item: 5,
     image: '/assets/services/hardware.webp',

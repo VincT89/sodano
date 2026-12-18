@@ -36,6 +36,7 @@ $name    = $clean($d['name'] ?? '');
 $email   = filter_var(trim($d['email'] ?? ''), FILTER_VALIDATE_EMAIL);
 $phone   = $clean($d['phone'] ?? '', 40);
 $area    = $clean($d['area'] ?? '', 40);
+$role    = $clean($d['role'] ?? '', 120);
 $lang    = $clean($d['lang'] ?? 'it', 5);
 $message = trim(mb_substr(strip_tags((string)($d['message'] ?? '')), 0, 5000));
 $consent = !empty($d['consent']) && $d['consent'] !== 'false';
@@ -55,9 +56,9 @@ $base = preg_replace('/[^A-Za-z0-9._-]+/', '-', pathinfo($cv['name'], PATHINFO_F
 $file = 'CV-' . (trim(mb_substr($base, 0, 60), '-.') ?: 'candidato') . '.' . $ext;
 $content = chunk_split(base64_encode(file_get_contents($cv['tmp_name'])));
 
-$subject = "Candidatura spontanea – $name" . ($area ? " – $area" : '');
-$text = "Nuova candidatura spontanea da sodanoconsulting.it\n\n"
-      . "Nome: $name\nEmail: $email\nTelefono: $phone\nArea di interesse: $area\nLingua: $lang\n\n"
+$subject = 'Candidatura – ' . ($role ?: 'spontanea') . " – $name";
+$text = "Nuova candidatura da sodanoconsulting.it\n\n"
+      . "Posizione: " . ($role ?: 'Candidatura spontanea') . "\nNome: $name\nEmail: $email\nTelefono: $phone\nArea di interesse: $area\nLingua: $lang\n\n"
       . "Presentazione:\n" . ($message ?: '-') . "\n\n"
       . "CV allegato: $file\n"
       . "Consenso privacy: sì – " . date('d/m/Y H:i') . " – IP $ip\n";

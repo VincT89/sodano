@@ -15,6 +15,8 @@ import SolutionsHub from './pages/SolutionsHub.jsx';
 import SolutionPage from './pages/SolutionPage.jsx';
 import CompanyPage from './pages/CompanyPage.jsx';
 import CareersPage from './pages/CareersPage.jsx';
+import IntelPage from './pages/IntelPage.jsx';
+import Focus from './components/Focus.jsx';
 import CookieBanner from './consent/CookieBanner.jsx';
 import Preloader from './components/Preloader.jsx';
 import Cursor from './components/Cursor.jsx';
@@ -46,11 +48,13 @@ export default function App() {
         <About />
         <Services />
         <Countries />
+        <Focus />
         <Contact />
       </main>
     );
   } else if (route.page === 'company') page = <CompanyPage />;
   else if (route.page === 'careers') page = <CareersPage />;
+  else if (route.page === 'intel') page = <IntelPage />;
   else if (route.page === 'service') page = <ServicePage key={route.path} id={route.id} />;
   else if (route.page === 'solutions') page = <SolutionsHub />;
   else if (route.page === 'solution') page = <SolutionPage key={route.path} id={route.id} />;

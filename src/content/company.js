@@ -32,6 +32,7 @@ export const COMPANY_TEXT = {
     roadIntro: 'Scriviamo la nostra storia dal lontano giugno 2015.',
     roadEnd: 'La storia continua…',
     mapLabel: 'Percorso delle tappe', pause: 'Metti in pausa', play: 'Riprendi', replay: 'Rivedi',
+    ctlBack: 'Indietro', ctlFwd: 'Avanti', ctlAuto: 'Pilota automatico', ctlHint: 'Tieni premute le frecce, anche sulla tastiera, per guidare tu la navicella.',
     steps: {
       y2015: { date: 'Giugno 2015', text: 'Domenico Sodano, appassionato da sempre di informatica e innovazione digitale, fonda l’attività: siti web, e-commerce e servizi di gestione digitale, prima in Puglia e Basilicata.' },
       y2019: { date: 'Settembre 2019', text: 'Dopo quattro anni di crescita costante arriva il marketing digitale: gestione dei social, advertising e marketing territoriale.' },
@@ -59,6 +60,7 @@ export const COMPANY_TEXT = {
     roadIntro: 'We have been writing our story since June 2015.',
     roadEnd: 'The story continues…',
     mapLabel: 'Path of the milestones', pause: 'Pause', play: 'Play', replay: 'Replay',
+    ctlBack: 'Back', ctlFwd: 'Forward', ctlAuto: 'Autopilot', ctlHint: 'Hold the arrows, on screen or on your keyboard, to fly the ship yourself.',
     steps: {
       y2015: { date: 'June 2015', text: 'Domenico Sodano, long passionate about IT and digital innovation, founds the business: websites, e-commerce and digital management services, first in Puglia and Basilicata.' },
       y2019: { date: 'September 2019', text: 'After four years of steady growth, digital marketing arrives: social media management, advertising and territorial marketing.' },
@@ -86,6 +88,7 @@ export const COMPANY_TEXT = {
     roadIntro: 'Wir schreiben unsere Geschichte seit Juni 2015.',
     roadEnd: 'Die Geschichte geht weiter…',
     mapLabel: 'Weg der Etappen', pause: 'Anhalten', play: 'Fortsetzen', replay: 'Nochmal ansehen',
+    ctlBack: 'Zurück', ctlFwd: 'Vorwärts', ctlAuto: 'Autopilot', ctlHint: 'Halten Sie die Pfeile gedrückt, auf dem Bildschirm oder der Tastatur, um das Raumschiff selbst zu steuern.',
     steps: {
       y2015: { date: 'Juni 2015', text: 'Domenico Sodano, seit jeher begeistert von IT und digitaler Innovation, gründet das Unternehmen: Websites, E-Commerce und digitale Verwaltungsdienste, zuerst in Apulien und der Basilikata.' },
       y2019: { date: 'September 2019', text: 'Nach vier Jahren stetigen Wachstums kommt digitales Marketing hinzu: Social-Media-Betreuung, Werbung und Regionalmarketing.' },
@@ -113,6 +116,7 @@ export const COMPANY_TEXT = {
     roadIntro: 'We schrijven ons verhaal sinds juni 2015.',
     roadEnd: 'Het verhaal gaat verder…',
     mapLabel: 'Pad van de mijlpalen', pause: 'Pauzeren', play: 'Afspelen', replay: 'Opnieuw bekijken',
+    ctlBack: 'Terug', ctlFwd: 'Vooruit', ctlAuto: 'Automatische piloot', ctlHint: 'Houd de pijlen ingedrukt, op het scherm of het toetsenbord, om het ruimteschip zelf te besturen.',
     steps: {
       y2015: { date: 'Juni 2015', text: 'Domenico Sodano, al jaren gepassioneerd door IT en digitale innovatie, richt het bedrijf op: websites, e-commerce en digitale beheerdiensten, eerst in Apulië en Basilicata.' },
       y2019: { date: 'September 2019', text: 'Na vier jaar gestage groei komt digitale marketing erbij: socialmediabeheer, advertenties en regiomarketing.' },

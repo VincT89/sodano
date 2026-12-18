@@ -6,6 +6,7 @@ import { SERVICES } from '../content/services.js';
 import { SOLUTIONS } from '../content/solutions.js';
 import { COMPANY_TEXT } from '../content/company.js';
 import { CAREERS_TEXT } from '../content/careers.js';
+import { INTEL_TEXT } from '../content/r4intel.js';
 import { R4_TEXT } from '../content/r4core.js';
 import { alternatesFor } from './routes.js';
 
@@ -65,6 +66,9 @@ export function headFor(route) {
   } else if (route.page === 'company') {
     title = COMPANY_TEXT[route.lang].metaTitle;
     description = COMPANY_TEXT[route.lang].metaDesc;
+  } else if (route.page === 'intel') {
+    title = INTEL_TEXT[route.lang].metaTitle;
+    description = INTEL_TEXT[route.lang].metaDesc;
   } else if (route.page === 'careers') {
     title = CAREERS_TEXT[route.lang].metaTitle;
     description = CAREERS_TEXT[route.lang].metaDesc;
